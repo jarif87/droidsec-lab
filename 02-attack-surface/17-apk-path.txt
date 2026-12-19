@@ -1,0 +1,2 @@
+$ adb shell pm path advanced.scientific.calculator.calc991.plus
+package:/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk

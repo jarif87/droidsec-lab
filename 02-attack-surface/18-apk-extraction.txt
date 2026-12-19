@@ -1,0 +1,3 @@
+$ adb shell pm path advanced.scientific.calculator.calc991.plus
+$ adb pull /data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk app.apk
+/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk: 1 file pulled, 0 skipped. 33.0 MB/s (25114703 bytes in 0.725s)

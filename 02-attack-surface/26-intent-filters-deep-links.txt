@@ -1,0 +1,1 @@
+$ grep -nE 'intent-filter|android:scheme|android:host|android:path|BROWSABLE|android.intent.action.VIEW' 21-android-manifest.txt

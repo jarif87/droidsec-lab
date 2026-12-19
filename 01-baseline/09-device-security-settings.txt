@@ -1,0 +1,334 @@
+# Android Device Security Settings Report
+
+**Test Date** Sat Dec 19 07:42:43 AM EST 2026
+
+**Total Commands** 7
+
+---
+
+## 1. Screen Lock Timeout
+
+**Command**
+
+```bash
+adb shell settings get secure lock_screen_lock_after_timeout
+```
+
+**Result**
+
+```text
+5000
+
+```
+
+---
+
+## 2. Accessibility Status
+
+**Command**
+
+```bash
+adb shell settings get secure accessibility_enabled
+```
+
+**Result**
+
+```text
+0
+
+```
+
+---
+
+## 3. Unknown App Installation (Legacy Setting)
+
+**Command**
+
+```bash
+adb shell settings get global install_non_market_apps
+```
+
+**Result**
+
+```text
+null
+
+```
+
+---
+
+## 4. Developer Options Status
+
+**Command**
+
+```bash
+adb shell settings get global development_settings_enabled
+```
+
+**Result**
+
+```text
+1
+
+```
+
+---
+
+## 5. USB Debugging Status
+
+**Command**
+
+```bash
+adb shell settings get global adb_enabled
+```
+
+**Result**
+
+```text
+1
+
+```
+
+---
+
+## 6. Device User Information
+
+**Command**
+
+```bash
+adb shell dumpsys user
+```
+
+**Result**
+
+```text
+Current user: 0
+Users:
+  UserInfo{0:null:c13} serialNo=0 isPrimary=true
+    Type: android.os.usertype.full.SYSTEM
+    Flags: 3091 (ADMIN|FULL|INITIALIZED|PRIMARY|SYSTEM)
+    State: RUNNING_UNLOCKED
+    Created: <unknown>
+    Last logged in: +47d3h2m33s886ms ago
+    Last logged in fingerprint: realme/RMX1993EEA/RMX1993L1:11/RKQ1.201112.002/1639416071285:user/release-keys
+    Start time: +47d3h2m25s108ms ago
+    Unlock time: +47d3h2m18s734ms ago
+    Has profile owner: false
+    Restrictions:
+      none
+    Device policy global restrictions:
+      null
+    Device policy local restrictions:
+      none
+    Effective restrictions:
+      none
+
+  Device owner id:-10000
+
+  Guest restrictions:
+    no_sms
+    no_install_unknown_sources
+    no_config_wifi
+    no_outgoing_calls
+
+  Device managed: false
+  Started users state: {0=3}
+
+  Max users: 4 (limit reached: false)
+  Supports switchable users: true
+  All guests ephemeral: false
+  Force ephemeral users: false
+  Is split-system user: false
+  Is headless-system mode: false
+  User version: 9
+
+  User types (7 types):
+    android.os.usertype.full.GUEST: 
+        mName: android.os.usertype.full.GUEST
+        mBaseType: FULL
+        mEnabled: true
+        mMaxAllowed: 1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: GUEST
+        mLabel: 0
+        mDefaultRestrictions: 
+            no_sms
+            no_install_unknown_sources
+            no_config_wifi
+            no_outgoing_calls
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+    android.os.usertype.profile.MANAGED: 
+        mName: android.os.usertype.profile.MANAGED
+        mBaseType: PROFILE
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: 1
+        mDefaultUserInfoFlags: MANAGED_PROFILE
+        mLabel: 0
+        mDefaultRestrictions: 
+            null
+        mIconBadge: 17302388
+        mBadgePlain: 17302383
+        mBadgeNoBackground: 17302385
+        mBadgeLabels.length: 3
+        mBadgeColors.length: 3
+        mDarkThemeBadgeColors.length: 3
+    android.os.usertype.system.HEADLESS: 
+        mName: android.os.usertype.system.HEADLESS
+        mBaseType: SYSTEM
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: 0
+        mLabel: 0
+        config_defaultFirstUserRestrictions: 
+            none
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+    android.os.usertype.full.SYSTEM: 
+        mName: android.os.usertype.full.SYSTEM
+        mBaseType: FULL|SYSTEM
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: 0
+        mLabel: 0
+        config_defaultFirstUserRestrictions: 
+            none
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+    android.os.usertype.full.SECONDARY: 
+        mName: android.os.usertype.full.SECONDARY
+        mBaseType: FULL
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: 0
+        mLabel: 0
+        mDefaultRestrictions: 
+            no_sms
+            no_outgoing_calls
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+    android.os.usertype.full.RESTRICTED: 
+        mName: android.os.usertype.full.RESTRICTED
+        mBaseType: FULL
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: RESTRICTED
+        mLabel: 0
+        mDefaultRestrictions: 
+            null
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+    android.os.usertype.full.DEMO: 
+        mName: android.os.usertype.full.DEMO
+        mBaseType: FULL
+        mEnabled: true
+        mMaxAllowed: -1
+        mMaxAllowedPerParent: -1
+        mDefaultUserInfoFlags: DEMO
+        mLabel: 0
+        mDefaultRestrictions: 
+            null
+        mIconBadge: 0
+        mBadgePlain: 0
+        mBadgeNoBackground: 0
+        mBadgeLabels.length: 0(null)
+        mBadgeColors.length: 0(null)
+        mDarkThemeBadgeColors.length: 0(null)
+
+Whitelisted packages per user type
+    Mode: 5 (enforced) (implicit)
+    Legend
+        0 -> android.os.usertype.full.DEMO
+        1 -> android.os.usertype.full.GUEST
+        2 -> android.os.usertype.full.RESTRICTED
+        3 -> android.os.usertype.full.SECONDARY
+        4 -> android.os.usertype.full.SYSTEM
+        5 -> android.os.usertype.profile.MANAGED
+        6 -> android.os.usertype.system.HEADLESS
+    14 packages:
+        com.android.internal.display.cutout.emulation.corner: 0 1 2 3 4 
+        com.android.internal.display.cutout.emulation.double: 0 1 2 3 4 
+        com.android.internal.systemui.navbar.gestural_wide_back: 0 1 2 3 4 
+        com.android.wallpapercropper: 0 1 2 3 4 
+        com.android.internal.display.cutout.emulation.tall: 0 1 2 3 4 
+        com.android.internal.systemui.navbar.threebutton: 0 1 2 3 4 
+        android: 0 1 2 3 4 5 6 
+        com.android.internal.systemui.navbar.twobutton: 0 1 2 3 4 
+        com.android.internal.systemui.navbar.gestural_extra_wide_back: 0 1 2 3 4 
+        com.android.providers.settings: 0 1 2 3 4 5 6 
+        com.android.wallpaper.livepicker: 0 1 2 3 4 
+        com.android.wallpaperbackup: 0 1 2 3 4 
+        com.android.internal.systemui.navbar.gestural: 0 1 2 3 4 
+        com.android.internal.systemui.navbar.gestural_narrow_back: 0 1 2 3 4 
+    No errors
+    4 warnings
+        com.android.internal.display.cutout.emulation.corner is whitelisted but not present.
+        com.android.internal.display.cutout.emulation.double is whitelisted but not present.
+        com.android.internal.display.cutout.emulation.tall is whitelisted but not present.
+        com.android.internal.systemui.navbar.twobutton is whitelisted but not present.
+
+```
+
+---
+
+## 7. Disk and Storage Statistics
+
+**Command**
+
+```bash
+adb shell dumpsys diskstats
+```
+
+**Result**
+
+```text
+Latency: 1ms [512B Data Write]
+Recent Disk Write Speed (kB/s) = 5762
+Data-Free: 64552304K / 113253356K total = 56% free
+Cache-Free: 64552304K / 113253356K total = 56% free
+System-Free: 895600K / 5427040K total = 16% free
+File-based Encryption: true
+App Size: 13552812032
+App Data Size: 33867437843
+App Cache Size: 6917394432
+Photos Size: 27725824
+Videos Size: 0
+Audio Size: 114688
+Downloads Size: 0
+System Size: 128000000000
+Other Size: 22746996736
+Package Names: ["com.coloros.backuprestore","com.pathao.user","com.google.android.networkstack.tethering","com.android.cts.priv.ctsshim","com.google.android.youtube","com.coloros.apprecover","com.qualcomm.qti.qcolor","com.google.android.ext.services","com.qualcomm.qti.improvetouch.service","com.revanced.net.revancedmanager","com.coloros.phonenoareainquire","com.oppo.oppopowermonitor","com.android.providers.telephony","com.android.dynsystem","com.bKash.customerapp","com.coloros.wirelesssettings","com.oplus.crashbox","com.android.theme.icon.pebble","com.google.android.googlequicksearchbox","com.google.android.cellbroadcastservice","com.coloros.smartsidebar","com.android.providers.calendar","com.google.android.permissioncontroller.overlay.oppo","org.telegram.messenger","com.android.providers.media","com.coloros.karaoke","com.qti.service.colorservice","com.google.android.onetimeinitializer","com.google.android.ext.shared","com.android.internal.systemui.navbar.gestural_wide_back","com.heytap.music","com.qualcomm.qti.simcontacts","com.qualcomm.qti.modemtestmode","com.android.wallpapercropper","com.android.wifi.resources.overlay.oplus","com.android.theme.icon.vessel","com.mgoogle.android.gms","com.android.theme.color.cinnamon","com.coloros.gamespace","com.android.theme.icon_pack.rounded.systemui","video.player.videoplayer","photo.editor.photoeditor.photoeditorpro","com.oppoex.afterservice","com.oplus.onetrace","com.android.theme.icon.taperedrect","com.media365ltd.doctime","com.oppo.operationManual","com.coloros.simsettings","com.oplus.oscenter","com.android.externalstorage","com.qualcomm.uimremoteclient","com.android.htmlviewer","com.coloros.healthcheck","com.whatsapp","com.qualcomm.qti.uceShimService","com.android.companiondevicemanager","com.coloros.weather.service","com.android.mms.service","com.android.providers.downloads","com.coloros.providers.downloads.ui","com.google.android.apps.authenticator2","com.global.foodpanda.android","com.coloros.athena","oplus.frameworkres.overlay.display.product","com.gamma.scan","com.coloros.blacklistapp","com.android.theme.icon_pack.rounded.android","vendor.qti.hardware.cacert.server","com.mediatek.omacp","com.qualcomm.qti.telephonyservice","android.frameworkres.overlay.display.product","com.google.android.verifier","com.coloros.locationproxy","com.android.theme.icon_pack.circular.themepicker","com.oplus.eid","vendor.qti.iwlan","com.google.android.configupdater","com.coloros.systemclone","com.google.android.providers.media.module","com.coloros.wifibackuprestore","com.google.android.overlay.modules.permissioncontroller","com.coloros.logkit","com.qualcomm.uimremoteserver","com.heytap.openid","ch.deletescape.lawnchair.plah","com.qti.confuridialer","com.coloros.focusmode","android.qvaoverlay.common","com.google.ar.core","com.android.vending","com.android.pacprocessor","com.android.simappdialog","com.coloros.oshare","com.dolby.daxservice","com.coloros.exsystemservice","com.coloros.eyeprotect","com.coloros.gesture","android.overlay.common","com.coloros.scenemode","com.tencent.ig","com.android.internal.display.cutout.emulation.hole","com.android.certinstaller","com.android.theme.color.black","com.android.carrierconfig","com.google.android.marvin.talkback","com.android.theme.color.green","com.android.theme.color.ocean","com.android.theme.color.space","com.wapi.wapicertmanage","com.android.internal.systemui.navbar.threebutton","com.google.android.apps.work.oobconfig","com.qti.qualcomm.datastatusnotification","com.coloros.bootreg","android","com.coloros.screenrecorder","com.android.contacts","com.qualcomm.qti.callfeaturessetting","com.qualcomm.wfd.service","com.android.theme.icon_pack.rounded.launcher","com.qti.qualcomm.deviceinfo","com.coloros.oppoguardelf","com.android.mms","com.android.mtp","com.android.nfc","com.android.ons","com.android.stk","com.android.backupconfirm","com.google.android.cellbroadcastreceiver.overlay","com.instagram.android","com.coloros.assistantscreen","com.coloros.activation","org.codeaurora.ims","com.android.statementservice","com.google.android.gm","android.overlay.target","android.autoinstalls.config.oppo","com.google.android.overlay.gmsconfig.common","com.android.settings.intelligence","com.android.internal.systemui.navbar.gestural_extra_wide_back","com.google.android.permissioncontroller","com.qualcomm.qti.dynamicddsservice","com.google.android.setupwizard","com.daraz.android","com.qualcomm.qcrilmsgtunnel","com.realme.wellbeing","com.android.providers.settings","com.android.sharedstoragebackup","advanced.scientific.calculator.calc991.plus","com.facebook.services","com.android.printspooler","com.google.android.overlay.gms","com.coloros.notificationmanager","com.android.theme.icon_pack.filled.settings","com.android.wifi.resources.overlay.common","com.google.android.overlay.modules.ext.services","com.snaptube.premium","com.android.incallui","com.coloros.ocs.opencapabilityservice","com.oppo.multimedia.dolby","com.android.se","com.android.inputdevices","com.google.android.apps.wellbeing","com.fido.asm","com.coloros.smartdrive","com.instagram.barcelona","com.android.bips","com.qti.dpmserviceapp","com.google.android.apps.nbu.files","com.heytap.appplatform","com.daemon.shelper","com.google.android.captiveportallogin","com.android.theme.icon_pack.circular.settings","com.google.android.accessibility.soundamplifier","com.google.android.overlay.gmsconfig.comms","app.morphe.android.youtube","com.qti.xdivert","com.coloros.securitykeyboard","com.oppo.launcher","com.oplus.customize.coreapp","com.google.android.apps.bard","com.google.android.apps.docs","android.frameworkres.overlay.ZERO_TOUCH","com.google.android.apps.maps","com.google.android.modulemetadata","com.oppo.wifitest","oplus","com.android.cellbroadcastreceiver","com.meld.app","com.google.android.webview","com.android.theme.icon.teardrop","com.coloros.wallpapers","com.coloros.sau","com.coloros.weather2","com.google.android.overlay.modules.documentsui","com.coloros.encryption","com.qualcomm.qti.simsettings","com.google.android.networkstack","com.google.android.contactkeys","com.android.server.telecom","com.google.android.syncadapters.contacts","com.color.uiengine","com.android.theme.icon_pack.rounded.themepicker","com.android.keychain","com.qti.snapdragon.qdcm_ff","com.android.wifi.resources.overlay.target","com.android.chrome","com.coloros.compass2","com.android.theme.icon_pack.filled.systemui","com.google.android.packageinstaller","com.nearme.statistics.rom","com.google.android.gms","com.google.android.gsf","com.google.android.tag","com.google.android.tts","com.android.wifi.resources","com.qualcomm.qti.gpudrivers.sm6150.api30","app.revanced.android.gms","com.android.phone.overlay.common","com.android.carrierconfig.overlay.common","com.android.calllogbackup","com.google.android.partnersetup","com.android.systemui.overlay.common","com.android.server.telecom.overlay.common","com.android.localtransport","com.google.android.videos","com.google.android.overlay.gmsconfig.gsa","com.android.carrierdefaultapp","com.qualcomm.qti.remoteSimlockAuth","com.coloros.lockassistant","com.qualcomm.qti.devicestatisticsservice","com.android.theme.font.notoserifsource","com.android.theme.icon_pack.filled.android","com.android.proxyhandler","com.android.internal.display.cutout.emulation.waterfall","com.qualcomm.qti.workloadclassifier","com.android.theme.icon_pack.circular.systemui","com.coloros.sceneservice","com.coloros.calculator","com.google.android.overlay.modules.permissioncontroller.forframework","com.google.android.feedback","com.google.android.printservice.recommendation","com.google.android.calendar","com.android.managedprovisioning","com.oppo.nhs","com.oppo.ota","com.oppo.sos","com.android.soundpicker","com.ubercab","com.oppo.camera","com.tencent.soter.soterserver","com.heytap.datamigration","com.google.android.documentsui","com.google.mainline.telemetry","com.coloros.uxdesign","com.coloros.alarmclock","com.simplemobiletools.gallery.pro","com.android.providers.partnerbookmarks","com.android.smspush","com.dominos.bd","com.coloros.gamespaceui","com.android.wallpaper.livepicker","bd.com.upay.customer","com.coloros.phonemanager","com.coloros.securepay","com.monotype.android.font.kapp.custom_1714429462","com.facebook.system","com.coloros.sauhelper","com.oppo.engineermode.network","com.realme.movieshot","com.android.theme.icon.squircle","com.google.android.apps.translate","com.coloros.safecenter","com.coloros.deepthinker","com.google.android.networkstack.permissionconfig","com.ibbl.cellfin","com.android.storagemanager","com.android.bookmarkprovider","com.ses.entitlement.o2","com.android.settings","com.qualcomm.qti.cne","com.qualcomm.qti.ims","com.qualcomm.qti.lpa","com.qualcomm.qti.uim","com.heytap.mcs","com.google.android.networkstack.overlay","com.oppo.engineermode","com.android.theme.icon_pack.filled.launcher","com.coloros.exserviceui","com.google.android.projection.gearhead","com.coloros.screenshot","com.oppo.bttestmode","com.qualcomm.location","com.oppo.atlas","com.oplus.postmanservice","com.google.android.safetycore","com.android.cts.ctsshim","com.coloros.video","com.google.android.overlay.modules.modulemetadata.forframework","com.android.theme.icon_pack.circular.launcher","com.coloros.filemanager","com.qualcomm.qti.uimGbaApp","com.android.vpndialogs","com.coloros.oppomultiapp","com.fido.uafclient","com.google.android.keep","com.coloros.soundrecorder","com.android.phone","com.android.shell","com.android.theme.icon_pack.filled.themepicker","com.android.wallpaperbackup","com.android.providers.blockednumber","com.android.email.partnerprovider","com.google.android.apps.work.clouddpc","com.android.providers.userdictionary","com.oppo.quicksearchbox","com.coloros.healthservice","com.qualcomm.qti.seccamservice","com.android.hotspot2.osulogin","com.google.android.gms.location.history","com.android.internal.systemui.navbar.gestural","com.android.location.fused","com.jndapp.iconpack.minimalist","com.android.theme.color.orchid","com.android.systemui","com.os.airforce","com.android.theme.color.purple","com.android.bluetoothmidiservice","com.qualcomm.qti.poweroffalarm","com.qti.ltebc","com.facebook.appmanager","com.oppo.tzupdate","com.oppo.engineermode.camera","com.nearme.romupdate","com.coloros.floatassistant","com.android.carrierconfig.overlay","com.coloros.childrenspace","com.xodo.pdf.reader","com.android.traceur","net.quetta.browser","com.google.android.cellbroadcastreceiver","com.heytap.cast","com.coloros.gallery3d","com.qualcomm.qti.server.wigig.tethering.rro","com.android.bluetooth","com.konasl.nagad","com.qualcomm.timeservice","com.qualcomm.atfwd","com.qualcomm.embms","com.android.providers.contacts","com.android.theme.icon.roundedrect","com.android.internal.systemui.navbar.gestural_narrow_back","com.coloros.securitypermission","com.android.cellbroadcastreceiver.overlay.common","com.android.theme.icon_pack.rounded.settings","com.google.android.inputmethod.latin","com.oppo.lfeh","com.android.theme.icon_pack.circular.android","com.google.android.apps.restore"]
+App Sizes: [11329536,213078016,106496,8192,299909120,393216,65536,372736,61440,17006592,1761280,106496,106496,110592,167550976,126976,118784,8192,571207680,106496,6914048,274432,12288,106180608,110592,7053312,155648,65536,57344,8192,18108416,139264,106496,61440,8192,8192,54468608,8192,7405568,8192,53936128,43036672,7606272,122880,8192,97320960,9134080,122880,114688,61440,110592,802816,4853760,273088512,110592,57344,5980160,106496,114688,114688,15757312,165879808,118784,8192,31846400,778240,8192,61440,352256,110592,8192,21045248,4190208,8192,57344,81920,487424,1753088,835584,110592,8192,114688,110592,5312512,18509824,57344,5406720,12288,56561664,159895552,61440,69632,454656,102400,106496,421888,561152,12288,8925184,3007778816,8192,110592,8192,57344,57737216,8192,8192,8192,110592,8192,11948032,106496,1343488,106496,2146304,4456448,57344,69632,8192,110592,106496,5713920,106496,835584,106496,106496,57344,8192,898158592,15499264,4800512,446464,61440,243531776,12288,57344,12288,1335296,8192,2805760,110592,1130496,148000768,110592,7221248,106496,57344,52912128,14442496,184320,12288,114688,8192,12288,8192,107376640,118784,2973696,114688,204800,110592,49741824,77824,438272,342405120,180224,106496,40882176,106496,114688,155648,8192,27332608,12288,385499136,106496,2703360,12288,114688,10489856,74928128,12288,224133120,8192,155648,106496,106496,67272704,273108992,8192,8380416,118784,52203520,8192,5627904,110592,118784,19750912,106496,2719744,2445312,8192,110592,110592,12288,389677056,4870144,8192,208896,1409024,841637888,114688,81920,121085952,8192,8192,389459968,12288,12288,110592,3944448,12288,12288,110592,46018560,12288,61440,8192,737280,57344,8192,8192,57344,8192,65536,8192,172032,7987200,8192,81920,65536,70385664,503808,114688,200704,606208,110592,252440576,16949248,110592,1118208,2789376,8192,1191936,9056256,30441472,880640,57344,88612864,87887872,303104,89391104,178630656,4673536,135168,4308992,110592,110592,7069696,8192,101343232,106496,131072,110592,80293888,131072,57344,110592,139264,241664,57344,110592,110592,126976,12288,114688,8192,872448,73916416,4345856,110592,397312,114688,110592,21151744,8192,974848,8192,8192,104603648,110592,548864,299008,434176,49860608,9502720,114688,73728,8192,106496,106496,872448,26140672,110592,331776,106496,61440,69632,57344,8192,106496,104824832,8192,12288,798449664,8192,57344,61440,167936,27422720,110592,110592,94208,6373376,12288,6090752,217776128,139264,273985536,126976,200704,9428992,8192,118784,103940096,57344,61440,57344,106496,8192,8192,118784,12288,8192,196112384,110592,8192,2240512]
+App Data Sizes: [196608,30085120,73728,65536,956030976,131072,143360,90112,143360,2813952,1388544,114688,13873152,69632,173969408,479232,24530944,65536,533221376,73728,278528,282624,69632,856993792,90112,200704,143360,90112,69632,65536,438272,69632,90112,69632,65536,65536,5697536,65536,970752,65536,54673408,85532672,73728,122880,65536,80830464,73728,319488,69632,73728,69632,5025792,81920,1109782528,73728,69632,1093632,73728,139264,192512,1273856,600670208,1019904,65536,23867392,270336,65536,147456,184320,73728,139264,4308992,86016,65536,69632,69632,217088,69632,5492736,69632,65536,286720,69632,716800,5414912,143360,1961984,143360,528384,127860736,69632,69632,184320,106496,139264,90112,253952,143360,69632,20780732416,65536,73728,65536,81920,561152,65536,65536,65536,69632,65536,135168,73728,135168,65536,249856,520192,69632,73728,65536,69632,438272,11669504,135168,192512,90112,73728,69632,65536,1596530688,204800,102400,73728,69632,160792576,143360,69632,69632,2453504,65536,376832,69632,172032,613588992,73728,217088,77824,69632,1933312,3194880,98304,69632,536576,65536,69632,65536,104374272,315392,90112,81920,73728,69632,4624384,69632,147456,152387584,69632,73728,70725632,196608,69632,10915840,65536,659456,69632,742137856,90112,69632,7348224,73728,532480,219160576,143360,57372672,57344,69632,65536,122880,243535872,3080192,65536,15396864,692224,593920,65536,114688,69632,143360,61440,180224,81920,69632,65536,151552,69632,69632,73797632,303104,65536,177315840,966656,812937216,495616,69632,414896128,65536,65536,75431936,69632,69632,73728,679936,69632,69632,106496,69632,69632,73728,139264,196608,147456,65536,65536,69632,65536,147456,65536,118784,1150976,65536,69632,69632,7868416,143360,98304,14938112,163840,167936,248143872,606208,73728,286720,524288,57344,229376,6221824,122105856,122880,73728,291377152,8433664,151552,60067840,48168960,155648,69632,10055680,69632,77824,69632,65536,176662291,1224704,63967232,69632,55762944,69632,69632,73728,761856,147456,143360,69632,69632,794624,69632,69632,65536,270336,2613248,352256,69632,90112,73728,69632,61440,65536,147456,65536,65536,21557248,69632,176128,90112,69632,41959424,430080,610304,98304,65536,155648,139264,73728,1228800,106496,720896,126976,143360,69632,69632,65536,69632,13819904,65536,2625536,99282944,65536,69632,155648,253952,123416576,172032,69632,2256896,106496,69632,131072,126636032,90112,79761408,139264,69632,513286144,139264,704512,163065856,143360,147456,143360,4272128,65536,65536,356352,69632,65536,449744896,98304,65536,212992]
+Cache Sizes: [102400,14905344,32768,32768,567382016,32768,32768,32768,32768,1638400,32768,32768,32768,32768,104538112,372736,32768,32768,401321984,32768,155648,32768,32768,398725120,32768,126976,32768,32768,32768,32768,90112,32768,32768,32768,32768,32768,675840,32768,53248,32768,16617472,20344832,32768,32768,32768,57344000,32768,253952,32768,32768,32768,344064,32768,69865472,32768,32768,827392,32768,32768,118784,131072,579010560,32768,32768,11055104,118784,32768,32768,86016,32768,32768,122880,32768,32768,32768,32768,32768,32768,126976,32768,32768,32768,32768,32768,3997696,32768,1888256,32768,77824,35762176,32768,32768,126976,32768,32768,32768,122880,32768,32768,82190336,32768,32768,32768,32768,77824,32768,32768,32768,32768,32768,32768,32768,32768,32768,167936,421888,32768,32768,32768,32768,155648,413696,32768,32768,32768,32768,32768,32768,1316315136,40960,32768,32768,32768,69574656,32768,32768,32768,184320,32768,212992,32768,32768,342888448,32768,32768,32768,32768,303104,106496,40960,32768,155648,32768,32768,32768,51539968,241664,32768,32768,32768,32768,110592,32768,32768,113332224,32768,32768,63811584,32768,32768,1802240,32768,389120,32768,706256896,32768,32768,253952,32768,77824,1740800,32768,34246656,32768,32768,32768,32768,108564480,2797568,32768,135168,135168,40960,32768,32768,32768,32768,32768,106496,32768,32768,32768,69632,32768,32768,53563392,233472,32768,151552,32768,65335296,32768,32768,77824,32768,32768,7376896,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,32768,102400,32768,32768,32768,307200,32768,32768,1548288,40960,126976,199155712,507904,32768,200704,360448,32768,163840,278528,121077760,32768,32768,254533632,122880,94208,11870208,16904192,32768,32768,77824,32768,32768,32768,32768,1474560,163840,32768,32768,46276608,32768,32768,32768,393216,32768,32768,32768,32768,32768,32768,32768,32768,167936,81920,286720,32768,32768,32768,32768,32768,32768,94208,32768,32768,7176192,32768,118784,32768,32768,32317440,233472,319488,32768,32768,32768,32768,32768,49152,32768,32768,32768,32768,32768,32768,32768,32768,13373440,32768,2043904,30781440,32768,32768,32768,32768,40960,32768,32768,32768,32768,32768,32768,104148992,32768,56885248,32768,32768,396587008,32768,32768,26619904,32768,32768,32768,32768,32768,32768,122880,32768,32768,268156928,32768,32768,69632]
+
+```
+
+---
+
+# End of Report

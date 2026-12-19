@@ -1,0 +1,1 @@
+$ grep -nE '<permission|android:permission|android:protectionLevel|android:readPermission|android:writePermission' 21-android-manifest.txt

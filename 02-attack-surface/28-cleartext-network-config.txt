@@ -1,0 +1,1 @@
+$ grep -nE 'android:usesCleartextTraffic|android:networkSecurityConfig' 21-android-manifest.txt

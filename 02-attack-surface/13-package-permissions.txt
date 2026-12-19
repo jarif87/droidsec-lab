@@ -1,0 +1,237 @@
+$ adb shell dumpsys package advanced.scientific.calculator.calc991.plus
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        72a4bf2 advanced.scientific.calculator.calc991.plus/.main.ytivitcArotaluclaCecneicS_kLCneODahnPWsyfdoUSygLOxHQLt_e filter f524243
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.google.android.c2dm.intent.RECEIVE:
+        908d0c0 advanced.scientific.calculator.calc991.plus/com.google.firebase.iid.FirebaseInstanceIdReceiver filter cdb91f9
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.service.quicksettings.action.QS_TILE:
+        f8d353e advanced.scientific.calculator.calc991.plus/.tile.class_IbfqIznfZl_DXCZdrjcFXYnPL_xsFR filter 14cbf9f permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "android.service.quicksettings.action.QS_TILE"
+
+Registered ContentProviders:
+  advanced.scientific.calculator.calc991.plus/ru.noties.jlatexmath.JLatexMathInitProvider:
+    Provider{b248d4c advanced.scientific.calculator.calc991.plus/ru.noties.jlatexmath.JLatexMathInitProvider}
+  advanced.scientific.calculator.calc991.plus/com.google.android.gms.ads.MobileAdsInitProvider:
+    Provider{e3ef576 advanced.scientific.calculator.calc991.plus/com.google.android.gms.ads.MobileAdsInitProvider}
+  advanced.scientific.calculator.calc991.plus/androidx.core.content.FileProvider:
+    Provider{82b0e6f advanced.scientific.calculator.calc991.plus/androidx.core.content.FileProvider}
+  advanced.scientific.calculator.calc991.plus/com.squareup.picasso.PicassoProvider:
+    Provider{de9f340 advanced.scientific.calculator.calc991.plus/com.squareup.picasso.PicassoProvider}
+  advanced.scientific.calculator.calc991.plus/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{1a0e57a advanced.scientific.calculator.calc991.plus/com.google.firebase.provider.FirebaseInitProvider}
+
+ContentProvider Authorities:
+  [advanced.scientific.calculator.calc991.plus.com.squareup.picasso]:
+    Provider{de9f340 advanced.scientific.calculator.calc991.plus/com.squareup.picasso.PicassoProvider}
+      applicationInfo=ApplicationInfo{d7ce06f advanced.scientific.calculator.calc991.plus}
+  [advanced.scientific.calculator.calc991.plus.jlatexmathinitprovider]:
+    Provider{b248d4c advanced.scientific.calculator.calc991.plus/ru.noties.jlatexmath.JLatexMathInitProvider}
+      applicationInfo=ApplicationInfo{f67917c advanced.scientific.calculator.calc991.plus}
+  [advanced.scientific.calculator.calc991.plus.mobileadsinitprovider]:
+    Provider{e3ef576 advanced.scientific.calculator.calc991.plus/com.google.android.gms.ads.MobileAdsInitProvider}
+      applicationInfo=ApplicationInfo{f54ea05 advanced.scientific.calculator.calc991.plus}
+  [advanced.scientific.calculator.calc991.plus.firebaseinitprovider]:
+    Provider{1a0e57a advanced.scientific.calculator.calc991.plus/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{b535a5a advanced.scientific.calculator.calc991.plus}
+  [advanced.scientific.calculator.calc991.plus.fileprovider]:
+    Provider{82b0e6f advanced.scientific.calculator.calc991.plus/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{3a1148b advanced.scientific.calculator.calc991.plus}
+
+Key Set Manager:
+  [advanced.scientific.calculator.calc991.plus]
+      Signing KeySets: 34
+
+Packages:
+  Package [advanced.scientific.calculator.calc991.plus] (bda94f8):
+    userId=10285
+    pkg=Package{5452dd1 advanced.scientific.calculator.calc991.plus}
+    codePath=/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==
+    resourcePath=/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==
+    legacyNativeLibraryDir=/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=20200814 minSdk=16 targetSdk=29
+    versionName=5.0.0.571
+    splits=[base]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{5452dd1 advanced.scientific.calculator.calc991.plus}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/advanced.scientific.calculator.calc991.plus
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      android.test.base
+    usesOptionalLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/android.test.base.jar
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2021-10-01 11:02:52
+    firstInstallTime=2021-10-01 11:02:54
+    lastUpdateTime=2021-10-01 11:02:54
+    signatures=PackageSignatures{3106036 version:2, signatures:[d7f1f224], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    requested permissions:
+      android.permission.WRITE_EXTERNAL_STORAGE: restricted=true
+      android.permission.READ_EXTERNAL_STORAGE: restricted=true
+      android.permission.VIBRATE
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.WAKE_LOCK
+      com.android.launcher.permission.INSTALL_SHORTCUT
+      com.android.vending.BILLING
+      com.google.android.c2dm.permission.RECEIVE
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    install permissions:
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.INTERNET: granted=true
+      com.android.vending.BILLING: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.VIBRATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=5114217 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /system/product/overlay/GoogleExtServicesConfigOverlay.apk
+      /system/product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+      /system/product/overlay/ModuleMetadataGoogleOverlay.apk
+      /system/product/overlay/FrameworksResCommon.apk
+      /system/product/overlay/FrameworksResCommonQva.apk
+      /my_product/overlay/android_framework_res_overlay.display.product.19672.apk
+      /vendor/overlay/FrameworksResTarget.apk
+      /my_product/overlay/framework_res_overlay_ZERO_TOUCH.19672.apk
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+    com.daraz.android:
+      advanced.scientific.calculator.calc991.plus
+    com.whatsapp:
+      advanced.scientific.calculator.calc991.plus
+    com.tencent.ig:
+      advanced.scientific.calculator.calc991.plus
+    video.player.videoplayer:
+      advanced.scientific.calculator.calc991.plus
+    com.os.airforce:
+      advanced.scientific.calculator.calc991.plus
+    com.instagram.android:
+      advanced.scientific.calculator.calc991.plus
+    com.snaptube.premium:
+      advanced.scientific.calculator.calc991.plus
+    app.morphe.android.youtube:
+      advanced.scientific.calculator.calc991.plus
+    com.jndapp.iconpack.minimalist:
+      advanced.scientific.calculator.calc991.plus
+  queryable via interaction:
+    User 0:
+      [com.android.localtransport,com.coloros.athena,com.tencent.soter.soterserver,com.coloros.securitypermission,com.oppo.engineermode.camera,com.oppo.atlas,com.android.certinstaller,com.coloros.wirelesssettings,com.oppo.engineermode.network,com.android.wallpaperbackup,com.coloros.deepthinker,com.oppo.engineermode,com.android.keychain,com.coloros.exsystemservice,com.oppo.oppopowermonitor,com.android.server.telecom,com.coloros.sau,com.coloros.oppoguardelf,com.coloros.safecenter,com.oplus.oscenter,com.android.providers.settings,android,com.oppo.multimedia.dolby,com.oppo.lfeh,com.oplus.postmanservice,com.daemon.shelper,com.coloros.simsettings,com.qti.snapdragon.qdcm_ff,com.wapi.wapicertmanage,com.android.inputdevices,com.oplus.customize.coreapp,com.oplus.crashbox,com.android.dynsystem,oplus,com.coloros.sauhelper,com.oplus.onetrace,com.coloros.healthservice,com.oppo.tzupdate,com.android.settings,com.heytap.appplatform,com.heytap.mcs,com.coloros.logkit,com.coloros.wifibackuprestore,com.coloros.notificationmanager,com.android.location.fused]:
+        advanced.scientific.calculator.calc991.plus
+
+Package Changes:
+  Sequence number=17716
+  User 0:
+    seq=226, package=com.bKash.customerapp
+    seq=2164, package=com.android.stk
+    seq=3184, package=com.dubox.drive
+    seq=4924, package=com.facebook.katana
+    seq=5316, package=com.facebook.lite
+    seq=6084, package=com.google.android.apps.authenticator2
+    seq=6268, package=com.freevpnplanet
+    seq=6515, package=bd.com.upay.customer
+    seq=8680, package=com.konasl.nagad
+    seq=11281, package=com.reddit.frontpage
+    seq=11355, package=video.player.videoplayer
+    seq=11716, package=com.dominos.bd
+    seq=13121, package=com.ibbl.cellfin
+    seq=13122, package=com.google.android.marvin.talkback
+    seq=13562, package=com.daraz.android
+    seq=13885, package=com.google.android.accessibility.soundamplifier
+    seq=14004, package=com.google.android.apps.bard
+    seq=14280, package=com.gamma.scan
+    seq=15073, package=com.google.android.verifier
+    seq=15140, package=com.google.ar.core
+    seq=15171, package=com.pathao.user
+    seq=15187, package=org.telegram.messenger
+    seq=15452, package=com.facebook.system
+    seq=15689, package=com.google.android.safetycore
+    seq=15691, package=com.media365ltd.doctime
+    seq=15814, package=com.nsave.app
+    seq=15887, package=com.google.android.apps.work.clouddpc
+    seq=15946, package=com.google.android.apps.wellbeing
+    seq=16040, package=com.softifybd.sbnetwork
+    seq=16186, package=com.xodo.pdf.reader
+    seq=16538, package=com.coloros.phonemanager
+    seq=16607, package=com.facebook.services
+    seq=16684, package=com.tencent.ig
+    seq=16737, package=net.quetta.browser
+    seq=16796, package=com.instagram.barcelona
+    seq=17028, package=com.google.android.apps.translate
+    seq=17030, package=com.google.android.calendar
+    seq=17031, package=com.google.android.inputmethod.latin
+    seq=17034, package=com.ubercab
+    seq=17169, package=com.google.android.apps.maps
+    seq=17170, package=com.google.android.youtube
+    seq=17281, package=com.surfshark.vpnclient.android
+    seq=17283, package=app.revanced.android.gms
+    seq=17380, package=com.google.android.googlequicksearchbox
+    seq=17389, package=com.google.android.gms
+    seq=17390, package=com.google.android.gm
+    seq=17391, package=com.google.android.contactkeys
+    seq=17587, package=com.google.android.webview
+    seq=17616, package=com.google.android.keep
+    seq=17619, package=com.google.android.tts
+    seq=17620, package=com.google.android.apps.nbu.files
+    seq=17621, package=com.android.chrome
+    seq=17622, package=com.whatsapp
+    seq=17623, package=com.global.foodpanda.android
+    seq=17642, package=com.os.airforce
+    seq=17646, package=com.instagram.android
+    seq=17650, package=com.android.vending
+    seq=17683, package=com.google.android.projection.gearhead
+    seq=17711, package=com.google.android.apps.docs
+    seq=17715, package=com.facebook.appmanager
+
+
+Dexopt state:
+  [advanced.scientific.calculator.calc991.plus]
+    path: /data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt]
+
+
+Compiler stats:
+  [advanced.scientific.calculator.calc991.plus]
+     base.apk - 11569
+
+APEX session state:
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+

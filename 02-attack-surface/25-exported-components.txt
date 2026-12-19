@@ -1,0 +1,1 @@
+$ grep -n 'android:exported' 21-android-manifest.txt

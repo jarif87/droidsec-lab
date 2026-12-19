@@ -1,0 +1,11 @@
+$ adb shell cmd appops get advanced.scientific.calculator.calc991.plus
+Uid mode: READ_EXTERNAL_STORAGE: ignore
+WRITE_EXTERNAL_STORAGE: ignore
+LEGACY_STORAGE: ignore
+VIBRATE: allow; time=+6d6h8m24s512ms ago; duration=+23ms
+READ_CLIPBOARD: allow; time=+1736d3h8m7s104ms ago
+WRITE_CLIPBOARD: allow; time=+1736d3h8m18s10ms ago
+WAKE_LOCK: allow; time=+6d6h13m0s187ms ago; duration=+12ms
+TOAST_WINDOW: allow; time=+1736d3h8m17s932ms ago; duration=+2s550ms
+MANAGE_EXTERNAL_STORAGE: default; rejectTime=+38d16h54m0s664ms ago
+NO_ISOLATED_STORAGE: deny; rejectTime=+38d16h54m0s663ms ago

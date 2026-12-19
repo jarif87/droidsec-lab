@@ -1,0 +1,34 @@
+$ ls -1 {00..31}-*.txt app.apk
+ls: cannot access '00-*.txt': No such file or directory
+01-phone-ip.txt
+02-top-1000-tcp-ports.txt
+03-full-tcp-port-scan.txt
+04-listening-sockets.txt
+05-adb-enabled.txt
+06-developer-options.txt
+07-ro-debuggable.txt
+08-ro-secure.txt
+09-adb-tcp-port.txt
+10-wireless-debugging.txt
+11-selinux-status.txt
+12-third-party-packages.txt
+13-package-permissions.txt
+14-package-appops.txt
+15-permission-groups.txt
+16-dangerous-permissions.txt
+17-apk-path.txt
+18-apk-extraction.txt
+19-apk-sha256.txt
+20-apk-declared-permissions.txt
+21-android-manifest.txt
+22-manifest-xmltree.txt
+23-apk-metadata.txt
+24-application-components.txt
+25-exported-components.txt
+26-intent-filters-deep-links.txt
+27-debug-backup-config.txt
+28-cleartext-network-config.txt
+29-custom-permissions.txt
+30-apk-signature.txt
+31-test-end.txt
+app.apk

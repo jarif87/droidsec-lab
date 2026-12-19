@@ -1,0 +1,2 @@
+$ apkanalyzer manifest print app.apk
+apkanalyzer: command not found

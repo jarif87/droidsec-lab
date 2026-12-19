@@ -1,0 +1,20 @@
+===== CONNECTED DEVICE =====
+List of devices attached
+bd0fe83c               device usb:1-2 product:RMX1993EEA model:RMX1993 device:RMX1993L1 transport_id:3
+
+===== MANUFACTURER =====
+realme
+===== DEVICE MODEL =====
+RMX1993
+===== ANDROID VERSION =====
+11
+===== SDK VERSION =====
+30
+===== SECURITY PATCH =====
+2021-10-05
+===== BUILD FINGERPRINT =====
+realme/RMX1993EEA/RMX1993L1:11/RKQ1.201112.002/1639416071285:user/release-keys
+===== VERIFIED BOOT STATE =====
+green
+===== BOOTLOADER LOCK STATUS =====
+1

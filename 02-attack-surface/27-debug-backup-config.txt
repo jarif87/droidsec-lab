@@ -1,0 +1,1 @@
+$ grep -nE 'android:debuggable|android:allowBackup|android:fullBackupContent|android:dataExtractionRules' 21-android-manifest.txt
