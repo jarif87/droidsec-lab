@@ -1,0 +1,138 @@
+$ adb logcat --pid=29729 -v time
+--------- beginning of main
+12-19 20:48:22.911 I/libc    (29729): SetHeapTaggingLevel: tag level set to 0
+12-19 20:48:22.918 E/or.calc991.plu(29729): Unknown bits set in runtime_flags: 0x40000000
+12-19 20:48:22.924 E/or.calc991.plu(29729): Not starting debugger since process cannot load the jdwp agent.
+12-19 20:48:22.931 E/RefClass(29729): java.lang.reflect.InvocationTargetException
+12-19 20:48:22.947 I/oplus.android.OplusFrameworkFactoryImpl(29729): get feature:IOplusScreenModeFeature
+12-19 20:48:22.947 I/oplus.android.OplusFrameworkFactoryImpl(29729): getOplusScreenModeFeature
+12-19 20:48:22.955 E/libc    (29729): Access denied finding property "ro.odm.prev.product.name"
+12-19 20:48:22.957 D/ApplicationLoaders(29729): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-19 20:48:22.960 I/or.calc991.plu(29729): The ClassLoaderContext is a special shared library.
+12-19 20:48:23.048 I/Perf    (29729): Connecting to perf service.
+12-19 20:48:23.059 D/NetworkSecurityConfig(29729): No Network Security Config specified, using platform default
+12-19 20:48:23.060 D/NetworkSecurityConfig(29729): No Network Security Config specified, using platform default
+12-19 20:48:23.069 I/MultiDex(29729): VM with version 2.1.0 has multidex support
+12-19 20:48:23.069 I/MultiDex(29729): Installing application
+12-19 20:48:23.069 I/MultiDex(29729): VM has multidex support, MultiDex support library is disabled.
+12-19 20:48:23.128 I/DynamiteModule(29729): Considering local module com.google.android.gms.measurement.dynamite:15 and remote module com.google.android.gms.measurement.dynamite:0
+12-19 20:48:23.128 I/DynamiteModule(29729): Selected local version of com.google.android.gms.measurement.dynamite
+12-19 20:48:23.136 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:23.150 W/or.calc991.plu(29729): ClassLoaderContext classpath size mismatch. expected=15, found=0 (DLC[];PCL[base.apk*1479684150:base.apk!classes2.dex*4177475232:base.apk!classes3.dex*4094993866:base.apk!classes4.dex*3326116416:base.apk!classes5.dex*439087573:base.apk!classes6.dex*2178656231:base.apk!classes7.dex*171420866:base.apk!classes8.dex*1107639701:base.apk!classes9.dex*868497953:base.apk!classes10.dex*4093515496:base.apk!classes11.dex*2125804201:base.apk!classes12.dex*493784200:base.apk!classes13.dex*2493100073:base.apk!classes14.dex*3059249609:base.apk!classes15.dex*2434712563]{PCL[/system/framework/org.apache.http.legacy.jar*3372527007]#PCL[/system/framework/com.android.media.remotedisplay.jar*1573936315]#PCL[/system/framework/com.android.location.provider.jar*1664931834]} | DLC[];PCL[])
+12-19 20:48:23.156 I/FirebaseCrashlytics(29729): Initializing Crashlytics 17.1.1
+12-19 20:48:23.169 W/DynamiteModule(29729): Local module descriptor class for com.google.firebase.auth not found.
+12-19 20:48:23.172 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:23.183 I/TetheringManager(29729): registerTetheringEventCallback:advanced.scientific.calculator.calc991.plus
+12-19 20:48:23.187 W/DynamiteModule(29729): Local module descriptor class for com.google.firebase.auth not found.
+12-19 20:48:23.194 I/FirebaseInitProvider(29729): FirebaseApp initialization successful
+12-19 20:48:23.197 I/FirebaseAuth(29729): [FirebaseAuth:] Preparing to create service connection to gms implementation
+12-19 20:48:23.198 I/DpmTcmClient(29729): RegisterTcmMonitor from: $Proxy1
+12-19 20:48:23.212 I/FA      (29729): App measurement initialized, version: 31000
+12-19 20:48:23.212 I/FA      (29729): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-19 20:48:23.213 I/FA      (29729): To enable faster debug mode event logging run:
+12-19 20:48:23.213 I/FA      (29729):   adb shell setprop debug.firebase.analytics.app advanced.scientific.calculator.calc991.plus
+12-19 20:48:23.215 I/or.calc991.plu(29729): The ClassLoaderContext is a special shared library.
+12-19 20:48:23.241 E/libEGL  (29729): Invalid file path for libcolorx-loader.so
+12-19 20:48:23.247 I/oplus.android.OplusFrameworkFactoryImpl(29729): getOplusRedPacketManager
+12-19 20:48:23.248 W/or.calc991.plu(29729): Unknown chunk type '200'.
+12-19 20:48:23.249 I/chatty  (29729): uid=10285(advanced.scientific.calculator.calc991.plus) identical 1 line
+12-19 20:48:23.249 W/or.calc991.plu(29729): Unknown chunk type '200'.
+12-19 20:48:23.277 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:23.280 I/DynamiteModule(29729): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:263500502
+12-19 20:48:23.281 I/DynamiteModule(29729): Selected remote version of com.google.android.gms.ads.dynamite, version >= 263500502
+12-19 20:48:23.281 V/DynamiteModule(29729): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-19 20:48:23.296 W/System  (29729): ClassLoader referenced unknown path: 
+12-19 20:48:23.323 W/or.calc991.plu(29729): ClassLoaderContext classpath size mismatch. expected=15, found=2 (DLC[];PCL[base.apk*1479684150:base.apk!classes2.dex*4177475232:base.apk!classes3.dex*4094993866:base.apk!classes4.dex*3326116416:base.apk!classes5.dex*439087573:base.apk!classes6.dex*2178656231:base.apk!classes7.dex*171420866:base.apk!classes8.dex*1107639701:base.apk!classes9.dex*868497953:base.apk!classes10.dex*4093515496:base.apk!classes11.dex*2125804201:base.apk!classes12.dex*493784200:base.apk!classes13.dex*2493100073:base.apk!classes14.dex*3059249609:base.apk!classes15.dex*2434712563]{PCL[/system/framework/org.apache.http.legacy.jar*3372527007]#PCL[/system/framework/com.android.media.remotedisplay.jar*1573936315]#PCL[/system/framework/com.android.location.provider.jar*1664931834]} | DLC[];PCL[/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk*2242945224:/data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk!classes2.dex*3448179033]{PCL[/system/framework/android.test.base.jar*2798937298]#PCL[/system/framework/org.apache.http.legacy.jar*3372527007]})
+--------- beginning of system
+12-19 20:48:23.331 E/OplusCustomizeRestrictionManager(29729): sInstance is null, start a new sInstance
+12-19 20:48:23.332 W/or.calc991.plu(29729): Found duplicate classes, falling back to extracting from APK : /data/app/~~kPTt5lh_TfkweAl_6Q34yA==/com.google.android.gms-oKbqoH-kyGuFAX73gihxVQ==/split_AdsDynamite_installtime.apk
+12-19 20:48:23.332 W/or.calc991.plu(29729): NOTE: This wastes RAM and hurts startup performance.
+12-19 20:48:23.332 W/or.calc991.plu(29729): Found duplicated class when checking oat files: 'Landroid/support/v4/graphics/drawable/IconCompatParcelizer;' in /data/app/~~njlWTRPKcUBKEguNViw_eA==/advanced.scientific.calculator.calc991.plus-YgxER54oE1bi5oQH_1NU1w==/base.apk and /data/app/~~kPTt5lh_TfkweAl_6Q34yA==/com.google.android.gms-oKbqoH-kyGuFAX73gihxVQ==/split_AdsDynamite_installtime.apk!classes2.dex
+12-19 20:48:23.787 D/FullKeyboardFragment(29729): updateFromSettings() called
+12-19 20:48:23.799 D/TestOverScroll(29729): getScaledOverscrollDistance: b
+12-19 20:48:23.848 D/TestOverScroll(29729): getScaledOverscrollDistance: b
+12-19 20:48:23.990 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:24.001 D/ACodec  (29729): ACodec() ro.oplus.audio.effect.type = dolby ro.oplus.audio.dolby.type = v351
+12-19 20:48:24.001 I/ACodec  (29729): new ACodec()
+12-19 20:48:24.001 D/ACodec  (29729): Now uninitialized
+12-19 20:48:24.002 D/OplusACodec(29729): OplusACodec [113]: 
+12-19 20:48:24.002 D/OplusACodec(29729): getBufferChannel: New
+12-19 20:48:24.005 W/System.err(29729): java.io.FileNotFoundException: File '/data/user/0/advanced.scientific.calculator.calc991.plus/files/userFunction.json' does not exist
+12-19 20:48:24.005 W/System.err(29729): 	at r.a.a.b.b.a(Unknown Source:100)
+12-19 20:48:24.005 W/System.err(29729): 	at r.a.a.b.b.d(Unknown Source:0)
+12-19 20:48:24.005 W/System.err(29729): 	at r.a.a.b.b.c(Unknown Source:4)
+12-19 20:48:24.005 W/System.err(29729): 	at e.d.y.c.d(Unknown Source:8)
+12-19 20:48:24.005 W/System.err(29729): 	at advanced.scientific.calculator.calc991.plus.main.ytivitcArotaluclaCecneicS_kLCneODahnPWsyfdoUSygLOxHQLt_e.N1(Unknown Source:7)
+12-19 20:48:24.005 W/System.err(29729): 	at advanced.scientific.calculator.calc991.plus.main.ytivitcArotaluclaCecneicS_kLCneODahnPWsyfdoUSygLOxHQLt_e.onStart(Unknown Source:19)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.Instrumentation.callActivityOnStart(Instrumentation.java:1436)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.Activity.performStart(Activity.java:8170)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.ActivityThread.handleStartActivity(ActivityThread.java:3743)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.servertransaction.TransactionExecutor.performLifecycleSequence(TransactionExecutor.java:232)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.servertransaction.TransactionExecutor.cycleToPath(TransactionExecutor.java:212)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:184)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:102)
+12-19 20:48:24.005 W/System.err(29729): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2307)
+12-19 20:48:24.005 W/System.err(29729): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-19 20:48:24.005 W/System.err(29729): 	at android.os.Looper.loop(Looper.java:254)
+12-19 20:48:24.006 W/System.err(29729): 	at android.app.ActivityThread.main(ActivityThread.java:8243)
+12-19 20:48:24.006 W/System.err(29729): 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 20:48:24.006 W/System.err(29729): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:612)
+12-19 20:48:24.006 W/System.err(29729): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1006)
+12-19 20:48:24.014 I/OMXClient(29729): IOmx service obtained
+12-19 20:48:24.022 I/OplusFeatureCache(29729): Milliseconds spent on init(): 6
+12-19 20:48:24.023 D/OplusSlideAnimOptHelper(29729): scrollEffectOpt enable = false
+12-19 20:48:24.025 D/ColorViewRootUtil(29729): initSwipState, isDisplayCompatApp false
+12-19 20:48:24.025 D/ColorViewRootUtil(29729): mScreenHeight 2340, mScreenWidth 1080
+12-19 20:48:24.026 I/FA      (29729): Tag Manager is not found and thus will not be used
+12-19 20:48:24.027 D/WindowManager(29729): Add to mViews: DecorView@a1dff85[ytivitcArotaluclaCecneicS_kLCneODahnPWsyfdoUSygLOxHQLt_e],pkg= advanced.scientific.calculator.calc991.plus
+12-19 20:48:24.147 I/ACodec  (29729): Successfully allocate component [OMX.google.raw.decoder]
+12-19 20:48:24.147 D/ACodec  (29729): AllocateComponent OMX.google.raw.decoder success
+12-19 20:48:24.147 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded
+12-19 20:48:24.148 I/ACodec  (29729): configureCodec() mime = audio/raw
+12-19 20:48:24.148 D/OplusUtils(29729): ACodec getComponentRole [92]: mime:audio/raw
+12-19 20:48:24.154 W/ExtendedACodec(29729): Failed to get extension for extradata parameter
+12-19 20:48:24.155 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded->Idle
+12-19 20:48:24.155 D/ACodec  (29729): [OMX.google.raw.decoder] Allocating 4 buffers of size 196608 (from 196608 using PresetByteBuffer) on input port
+12-19 20:48:24.177 D/ACodec  (29729): [OMX.google.raw.decoder] Allocating 4 buffers of size 196608 (from 196608 using PresetByteBuffer) on output port
+12-19 20:48:24.182 D/ACodec  (29729): [OMX.google.raw.decoder] Now Idle->Executing
+12-19 20:48:24.184 D/ACodec  (29729): [OMX.google.raw.decoder] Now Executing
+12-19 20:48:24.190 D/ACodec  (29729): [OMX.google.raw.decoder] Now Executing->Idle
+12-19 20:48:24.193 D/ACodec  (29729): [OMX.google.raw.decoder] Now Idle->Loaded
+12-19 20:48:24.193 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded
+12-19 20:48:24.194 D/ACodec  (29729): Now uninitialized
+12-19 20:48:24.198 D/OplusACodec(29729): ~OplusACodec [127]: 
+12-19 20:48:24.198 I/ACodec  (29729): ~ACodec()
+12-19 20:48:24.216 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:24.217 D/ACodec  (29729): ACodec() ro.oplus.audio.effect.type = dolby ro.oplus.audio.dolby.type = v351
+12-19 20:48:24.217 I/ACodec  (29729): new ACodec()
+12-19 20:48:24.217 D/ACodec  (29729): Now uninitialized
+12-19 20:48:24.217 D/OplusACodec(29729): OplusACodec [113]: 
+12-19 20:48:24.217 D/OplusACodec(29729): getBufferChannel: New
+12-19 20:48:24.220 I/OMXClient(29729): IOmx service obtained
+12-19 20:48:24.221 I/ACodec  (29729): Successfully allocate component [OMX.google.raw.decoder]
+12-19 20:48:24.221 D/ACodec  (29729): AllocateComponent OMX.google.raw.decoder success
+12-19 20:48:24.221 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded
+12-19 20:48:24.222 I/ACodec  (29729): configureCodec() mime = audio/raw
+12-19 20:48:24.222 D/OplusUtils(29729): ACodec getComponentRole [92]: mime:audio/raw
+12-19 20:48:24.224 W/ExtendedACodec(29729): Failed to get extension for extradata parameter
+12-19 20:48:24.224 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded->Idle
+12-19 20:48:24.225 D/ACodec  (29729): [OMX.google.raw.decoder] Allocating 4 buffers of size 196608 (from 196608 using PresetByteBuffer) on input port
+12-19 20:48:24.228 D/ACodec  (29729): [OMX.google.raw.decoder] Allocating 4 buffers of size 196608 (from 196608 using PresetByteBuffer) on output port
+12-19 20:48:24.232 D/ACodec  (29729): [OMX.google.raw.decoder] Now Idle->Executing
+12-19 20:48:24.233 D/ACodec  (29729): [OMX.google.raw.decoder] Now Executing
+12-19 20:48:24.237 D/ACodec  (29729): [OMX.google.raw.decoder] Now Executing->Idle
+12-19 20:48:24.239 D/ACodec  (29729): [OMX.google.raw.decoder] Now Idle->Loaded
+12-19 20:48:24.239 D/ACodec  (29729): [OMX.google.raw.decoder] Now Loaded
+12-19 20:48:24.240 D/ACodec  (29729): Now uninitialized
+12-19 20:48:24.241 D/OplusACodec(29729): ~OplusACodec [127]: 
+12-19 20:48:24.241 I/ACodec  (29729): ~ACodec()
+12-19 20:48:24.291 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:24.333 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:24.342 E/Parcel  (29729): Reading a NULL string not supported here.
+12-19 20:48:25.122 W/System  (29729): A resource failed to call close. 
+12-19 20:48:25.124 I/chatty  (29729): uid=10285(advanced.scientific.calculator.calc991.plus) FinalizerDaemon identical 75 lines
+12-19 20:48:25.124 W/System  (29729): A resource failed to call close. 
+12-19 20:48:28.039 I/or.calc991.plu(29729): Waiting for a blocking GC ProfileSaver
+12-19 20:48:28.143 W/System  (29729): A resource failed to call close. 
+12-19 20:48:28.143 I/or.calc991.plu(29729): WaitForGcToComplete blocked ProfileSaver on RunEmptyCheckpoint for 103.784ms
+12-19 20:48:28.143 W/System  (29729): A resource failed to call close. 

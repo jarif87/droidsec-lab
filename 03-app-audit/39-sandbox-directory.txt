@@ -1,0 +1,2 @@
+$ adb shell run-as advanced.scientific.calculator.calc991.plus ls -la
+SKIPPED: Application is not debuggable. Android sandbox restriction respected.

@@ -1,0 +1,2 @@
+$ adb install -r app.apk
+adb: failed to install app.apk: Performing Streamed Install

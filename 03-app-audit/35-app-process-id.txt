@@ -1,0 +1,2 @@
+$ adb shell pidof advanced.scientific.calculator.calc991.plus
+29729

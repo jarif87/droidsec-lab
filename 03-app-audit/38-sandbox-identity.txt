@@ -1,0 +1,6 @@
+$ adb shell run-as com.example.app id
+run-as: unknown package: com.example.app
+$ adb shell run-as advanced.scientific.calculator.calc991.plus id
+run-as: package not debuggable: advanced.scientific.calculator.calc991.plus
+$ adb shell run-as advanced.scientific.calculator.calc991.plus id
+run-as: package not debuggable: advanced.scientific.calculator.calc991.plus

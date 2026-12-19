@@ -1,0 +1,3 @@
+Package: advanced.scientific.calculator.calc991.plus
+Test: Deep-link security assessment
+NOT APPLICABLE: No documented deep link identified in the reviewed manifest.

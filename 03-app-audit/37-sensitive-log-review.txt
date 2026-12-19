@@ -1,0 +1,2 @@
+$ grep -Eic 'token|password|secret|authorization|cookie|email|phone' 36-app-logcat.txt
+0
