@@ -2148,3 +2148,941 @@ $ grep -nE 'intent-filter|android:scheme|android:host|android:path|BROWSABLE|and
 ```text
 $ grep -nE 'android:debuggable|android:allowBackup|android:fullBackupContent|android:dataExtractionRules' 21-android-manifest.txt
 ```
+
+# Phase 3 — Android Application Security Assessment
+
+**Evidence-based technical report | 19 December 2026 | Status: completed evidence collection, incomplete security coverage**
+
+## 1. Executive summary
+
+The assessment examined CalcES on a Realme RMX1993 (Android 11, API 30, Phase 1 baseline). APK identification, signature verification, manifest and resource decoding, runtime launch, limited log review and non-debuggable sandbox enforcement were achieved. Cleartext traffic permission and broad backup eligibility are verified configuration concerns; no exploitable vulnerability or sensitive-data compromise was demonstrated. Java source analysis failed and nine dependent tests remain blocked. This report is not a security certification.
+
+## 2. Scope and methodology
+
+Scope: the supplied APK and local installed calculator only, subject to explicit authorization. Device ownership alone does not establish third-party application testing permission. No production account, external endpoint exploitation, sandbox bypass, or actual data extraction is evidenced. Tools: Kali Linux, ADB, aapt, apksigner, JADX, Apktool, grep, unzip, find, SHA-256. MobSF was not evidenced. Phase 2 APK extraction is the baseline, not a new Phase 3 extraction.
+
+- Package: `advanced.scientific.calculator.calc991.plus`
+- Version: 5.0.0.571 (20200814); min SDK 16; target/compile SDK 29.
+- Start/end: 2026-12-19 09:25:59–10:06:01 UTC−05:00 (40m 02s).
+- APK recorded SHA-256: `ee3d91c9fc3b262f1fecb5af917144c34363982468956a67c9418e81e3b6bf16`
+- Evidence: 43 numbered items, including a screenshot at 33 and an additional duplicate attachment at 38. Numbered items are not necessarily distinct executed commands.
+
+## 3. Serial command and evidence register
+
+Each entry preserves the recorded command, status and interpretation. Long outputs are summarized rather than reproduced wholesale; raw evidence filenames are the audit references. No command was rerun by the report author.
+
+### 01 — Test Start
+
+**Evidence:** `01-test-start.txt`  
+**Status:** Recorded
+
+```bash
+date -Is
+```
+
+**Recorded output (including command header):**
+
+```text
+$ date -Is
+2026-12-19T09:25:59-05:00
+```
+
+Start timestamp 09:25:59 UTC−05:00.
+
+### 02 — Device Connection
+
+**Evidence:** `02-device-connection.txt`  
+**Status:** Pass
+
+```bash
+adb devices -l
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb devices -l
+List of devices attached
+bd0fe83c               device usb:1-2 product:RMX1993EEA model:RMX1993 device:RMX1993L1 transport_id:3
+```
+
+Authorized USB ADB connection; RMX1993, serial bd0fe83c.
+
+### 03 — Apk Availability
+
+**Evidence:** `03-apk-availability.txt`  
+**Status:** Pass
+
+```bash
+ls -lh app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ ls -lh app.apk
+-rw-r--r-- 1 kali kali 24M Dec 19 08:49 app.apk
+```
+
+APK present, displayed size 24M; Phase 2 extraction recorded 25,114,703 bytes.
+
+### 04 — Apk Sha256
+
+**Evidence:** `04-apk-sha256.txt`  
+**Status:** Pass (recorded)
+
+```bash
+sha256sum app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ sha256sum app.apk
+ee3d91c9fc3b262f1fecb5af917144c34363982468956a67c9418e81e3b6bf16  app.apk
+```
+
+SHA-256 agrees with Phase 2 and closing hash record; APK bytes not supplied.
+
+### 05 — Apk File Type
+
+**Evidence:** `05-apk-file-type.txt`  
+**Status:** Pass
+
+```bash
+file app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ file app.apk
+app.apk: Android package (APK), with AndroidManifest.xml
+```
+
+Android APK with AndroidManifest.xml identified.
+
+### 06 — Apk Metadata
+
+**Evidence:** `06-apk-metadata.txt`  
+**Status:** Pass
+
+```bash
+aapt dump badging app.apk
+```
+
+CalcES 5.0.0.571, versionCode 20200814, min SDK 16, target/compile SDK 29.
+
+### 07 — Apk Signature
+
+**Evidence:** `07-apk-signature.txt`  
+**Status:** Pass
+
+```bash
+apksigner verify --verbose --print-certs app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ apksigner verify --verbose --print-certs app.apk
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+```
+
+Signature verifies v1/v2, one RSA 2048-bit signer; v3/v3.1/v4 and SourceStamp not verified. Provenance not established.
+
+### 08 — Apk Permissions
+
+**Evidence:** `08-apk-permissions.txt`  
+**Status:** Pass
+
+```bash
+aapt dump permissions app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ aapt dump permissions app.apk
+package: advanced.scientific.calculator.calc991.plus
+uses-permission: name='android.permission.WRITE_EXTERNAL_STORAGE'
+uses-permission: name='android.permission.READ_EXTERNAL_STORAGE'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='com.android.launcher.permission.INSTALL_SHORTCUT'
+uses-permission: name='com.android.vending.BILLING'
+uses-permission: name='com.google.android.c2dm.permission.RECEIVE'
+uses-permission: name='com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE'
+```
+
+Ten declared permissions; two storage permissions are dangerous, denied in Phase 2. Declaration is not a runtime grant.
+
+### 09 — Manifest Xmltree
+
+**Evidence:** `09-manifest-xmltree.txt`  
+**Status:** Pass
+
+```bash
+aapt dump xmltree app.apk AndroidManifest.xml
+```
+
+Binary manifest decoded; corroborates application metadata and configuration.
+
+### 10 — Jadx Version
+
+**Evidence:** `10-jadx-version.txt`  
+**Status:** Pass
+
+```bash
+jadx --version
+```
+
+**Recorded output (including command header):**
+
+```text
+$ jadx --version
+1.5.7
+```
+
+JADX 1.5.7 available.
+
+### 11 — Apktool Version
+
+**Evidence:** `11-apktool-version.txt`  
+**Status:** Pass
+
+```bash
+apktool --version
+```
+
+**Recorded output (including command header):**
+
+```text
+$ apktool --version
+2.7.0-dirty
+```
+
+Apktool 2.7.0-dirty available.
+
+### 12 — Jadx Decompilation
+
+**Evidence:** `12-jadx-decompilation.txt`  
+**Status:** Failed
+
+```bash
+jadx -d jadx-output app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ jadx -d jadx-output app.apk
+ERROR - Incorrect arguments: File not found /usr/share/jadx/bin/app.apk
+```
+
+JADX resolved relative APK path to /usr/share/jadx/bin/app.apk, which was absent. No successful retry supplied.
+
+### 13 — Apktool Decoding
+
+**Evidence:** `13-apktool-decoding.txt`  
+**Status:** Pass
+
+```bash
+apktool d app.apk -o apktool-output
+```
+
+**Recorded output (including command header):**
+
+```text
+$ apktool d app.apk -o apktool-output
+I: Using Apktool 2.7.0-dirty on app.apk
+I: Loading resource table...
+I: Decoding AndroidManifest.xml with resources...
+I: Loading resource table from file: /home/kali/.local/share/apktool/framework/1.apk
+I: Regular manifest package...
+I: Decoding file-resources...
+I: Decoding values */* XMLs...
+I: Baksmaling classes.dex...
+I: Baksmaling classes2.dex...
+I: Copying assets and libs...
+I: Copying unknown files...
+I: Copying original files...
+```
+
+Apktool decoded resources and both DEX files into Smali. This is not Java decompilation.
+
+### 14 — Decoded Manifest
+
+**Evidence:** `14-decoded-manifest.txt`  
+**Status:** Pass
+
+```bash
+cat apktool-output/AndroidManifest.xml
+```
+
+Readable manifest obtained; component and configuration review possible.
+
+### 15 — Apk File Inventory
+
+**Evidence:** `15-apk-file-inventory.txt`  
+**Status:** Pass
+
+```bash
+unzip -l app.apk
+```
+
+4,486 archive files, 42,600,231 uncompressed bytes, two DEX files.
+
+### 16 — Configuration Files
+
+**Evidence:** `16-configuration-files.txt`  
+**Status:** Pass
+
+```bash
+find apktool-output/res/xml apktool-output/assets -type f
+```
+
+Configuration/assets inventory; jQuery 2.1.4 and HTML assets identified. Listing alone does not establish vulnerable usage.
+
+### 17 — Backup Debug Config
+
+**Evidence:** `17-backup-debug-config.txt`  
+**Status:** Concern
+
+```bash
+grep -nE 'allowBackup|fullBackupContent|dataExtractionRules|debuggable' apktool-output/AndroidManifest.xml
+```
+
+allowBackup=true, fullBackupContent=true; debuggable absent (default false). Actual backup contents not tested.
+
+### 18 — Network Security Config
+
+**Evidence:** `18-network-security-config.txt`  
+**Status:** Concern
+
+```bash
+grep -nE 'usesCleartextTraffic|networkSecurityConfig' apktool-output/AndroidManifest.xml
+```
+
+usesCleartextTraffic=true; no custom networkSecurityConfig declared. Actual HTTP traffic not captured.
+
+### 19 — Exported Components
+
+**Evidence:** `19-exported-components.txt`  
+**Status:** Review
+
+```bash
+grep -nE 'android:exported|android:permission|android:grantUriPermissions' apktool-output/AndroidManifest.xml
+```
+
+Two explicitly exported components have declared permissions; launcher and tile implicit export behavior relevant. Five providers explicitly non-exported; FileProvider allows URI grants.
+
+### 20 — Deep Link Config
+
+**Evidence:** `20-deep-link-config.txt`  
+**Status:** Pass (inventory)
+
+```bash
+grep -nE 'intent-filter|BROWSABLE|android.intent.action.VIEW|android:scheme|android:host|android:path' apktool-output/AndroidManifest.xml
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -nE 'intent-filter|BROWSABLE|android.intent.action.VIEW|android:scheme|android:host|android:path' apktool-output/AndroidManifest.xml
+16:            <intent-filter>
+19:            </intent-filter>
+47:            <intent-filter>
+49:            </intent-filter>
+65:            <intent-filter>
+67:            </intent-filter>
+```
+
+Three intent filters; no VIEW/BROWSABLE or scheme/host/path declarations identified. No documented deep link.
+
+### 21 — Sensitive Value Review
+
+**Evidence:** `21-sensitive-value-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'api_key|apikey|password|client_secret|access_token|private_key' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'api_key|apikey|password|client_secret|access_token|private_key' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Hardcoded sensitive values search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 22 — Logging Review
+
+**Evidence:** `22-logging-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'Log\.(d|v|i|w|e)|System\.out\.print' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'Log\.(d|v|i|w|e)|System\.out\.print' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Logging calls search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 23 — Local Storage Review
+
+**Evidence:** `23-local-storage-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'SharedPreferences|SQLiteDatabase|openFileOutput|EncryptedSharedPreferences' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'SharedPreferences|SQLiteDatabase|openFileOutput|EncryptedSharedPreferences' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Local storage apis search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 24 — Webview Review
+
+**Evidence:** `24-webview-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'setJavaScriptEnabled|addJavascriptInterface|setAllowFileAccess|setAllowUniversalAccessFromFileURLs|setMixedContentMode' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'setJavaScriptEnabled|addJavascriptInterface|setAllowFileAccess|setAllowUniversalAccessFromFileURLs|setMixedContentMode' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Webview settings search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 25 — Tls Review
+
+**Evidence:** `25-tls-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'TrustManager|HostnameVerifier|SSLContext|onReceivedSslError|CertificatePinner' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'TrustManager|HostnameVerifier|SSLContext|onReceivedSslError|CertificatePinner' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Tls trust decisions search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 26 — Cryptography Review
+
+**Evidence:** `26-cryptography-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'Cipher\.getInstance|SecretKeySpec|MessageDigest|SecureRandom|IvParameterSpec' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'Cipher\.getInstance|SecretKeySpec|MessageDigest|SecureRandom|IvParameterSpec' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Cryptographic apis search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 27 — Endpoint Review
+
+**Evidence:** `27-endpoint-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'https?://' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'https?://' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Network endpoints search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 28 — Authentication Session Review
+
+**Evidence:** `28-authentication-session-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'Authorization|Bearer|SessionManager|refreshToken|CookieManager|logout' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'Authorization|Bearer|SessionManager|refreshToken|CookieManager|logout' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Authentication/session apis search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 29 — Intent Input Review
+
+**Evidence:** `29-intent-input-review.txt`  
+**Status:** Blocked
+
+```bash
+grep -rilE 'getIntent\(|getData\(|getStringExtra\(|onNewIntent\(' jadx-output/sources
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -rilE 'getIntent\(|getData\(|getStringExtra\(|onNewIntent\(' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
+```
+
+Intent input handling search failed because jadx-output/sources did not exist. No conclusion about presence or absence of weaknesses.
+
+### 30 — Installed App Review
+
+**Evidence:** `30-installed-app-review.txt`  
+**Status:** Invalid target
+
+```bash
+adb shell dumpsys package com.example.app
+```
+
+Placeholder com.example.app used. Output is broad package visibility data, not a valid target review. Phase 2 targeted dump remains baseline.
+
+### 31 — Test App Installation
+
+**Evidence:** `31-test-app-installation.txt`  
+**Status:** Failed
+
+```bash
+adb install -r app.apk
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb install -r app.apk
+adb: failed to install app.apk: Performing Streamed Install
+```
+
+Streamed install failed; underlying reason unknown. Existing installed app used subsequently; no fresh install proven.
+
+### 32 — App Launch
+
+**Evidence:** `32-app-launch.txt`  
+**Status:** Failed
+
+```bash
+adb shell monkey -p com.example.app -c android.intent.category.LAUNCHER 1
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb shell monkey -p com.example.app -c android.intent.category.LAUNCHER 1
+adb: device unauthorized.
+This adb server's $ADB_VENDOR_KEYS is not set
+Try 'adb kill-server' if that seems wrong.
+Otherwise check for a confirmation dialog on your device.
+```
+
+ADB unauthorized; placeholder package also incorrect. Later corrected launch documented in screenshot.
+
+### 33 — App Process Identification
+
+**Evidence:** `33-app-process-identification.webp`  
+**Status:** Pass (retry)
+
+```bash
+adb shell pm path advanced.scientific.calculator.calc991.plus
+adb shell monkey -p advanced.scientific.calculator.calc991.plus -c android.intent.category.LAUNCHER 1
+adb shell ps -A | grep -i calculator
+```
+
+Screenshot shows package path, corrected Monkey launch (1 event, 163 ms), process PID 29729, user u0_a285, state S. Original 33-app-process-id.txt is listed but not supplied under that name.
+
+### 34 — App Logcat
+
+**Evidence:** `34-app-logcat.txt`  
+**Status:** Invalid capture
+
+```bash
+adb logcat --pid=12345 -v time
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb logcat --pid=12345 -v time
+```
+
+Placeholder PID 12345; file contains command only. No runtime evidence.
+
+### 35 — App Process Id
+
+**Evidence:** `35-app-process-id.txt`  
+**Status:** Pass
+
+```bash
+adb shell pidof advanced.scientific.calculator.calc991.plus
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb shell pidof advanced.scientific.calculator.calc991.plus
+29729
+```
+
+Actual PID 29729 returned. Uploaded filename differs from closing inventory; compare hashes below.
+
+### 36 — App Logcat
+
+**Evidence:** `36-app-logcat.txt`  
+**Status:** Pass (limited)
+
+```bash
+adb logcat --pid=29729 -v time
+```
+
+PID-filtered runtime log; observed timestamps 20:48:22.911–20:48:28.143 (about 5.232 seconds of logged events, not necessarily capture duration).
+
+### 37 — Sensitive Log Review
+
+**Evidence:** `37-sensitive-log-review.txt`  
+**Status:** Pass (limited)
+
+```bash
+grep -Eic 'token|password|secret|authorization|cookie|email|phone' 36-app-logcat.txt
+```
+
+**Recorded output (including command header):**
+
+```text
+$ grep -Eic 'token|password|secret|authorization|cookie|email|phone' 36-app-logcat.txt
+0
+```
+
+Zero matching lines for seven sensitive keywords; not proof of absence of sensitive data.
+
+### 38 — Sandbox Identity
+
+**Evidence:** `38-sandbox-identity.txt`  
+**Status:** Pass (expected denial)
+
+```bash
+adb shell run-as com.example.app id
+adb shell run-as advanced.scientific.calculator.calc991.plus id
+adb shell run-as advanced.scientific.calculator.calc991.plus id
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb shell run-as com.example.app id
+run-as: unknown package: com.example.app
+$ adb shell run-as advanced.scientific.calculator.calc991.plus id
+run-as: package not debuggable: advanced.scientific.calculator.calc991.plus
+$ adb shell run-as advanced.scientific.calculator.calc991.plus id
+run-as: package not debuggable: advanced.scientific.calculator.calc991.plus
+```
+
+Initial placeholder returned unknown package; corrected run-as rejected twice because package not debuggable. Duplicate attachment is not a separate test.
+
+### 39 — Sandbox Directory
+
+**Evidence:** `39-sandbox-directory.txt`  
+**Status:** Skipped
+
+```bash
+adb shell run-as advanced.scientific.calculator.calc991.plus ls -la
+```
+
+**Recorded output (including command header):**
+
+```text
+$ adb shell run-as advanced.scientific.calculator.calc991.plus ls -la
+SKIPPED: Application is not debuggable. Android sandbox restriction respected.
+```
+
+Directory inspection intentionally not executed after run-as denial; evidence contains planned command and skip note.
+
+### 40 — Deep Link Test
+
+**Evidence:** `40-deep-link-test.txt`  
+**Status:** Not applicable
+
+No shell command recorded; evidence is a status note.
+
+**Recorded output (including command header):**
+
+```text
+Package: advanced.scientific.calculator.calc991.plus
+Test: Deep-link security assessment
+NOT APPLICABLE: No documented deep link identified in the reviewed manifest.
+```
+
+No documented deep link identified. No am start deep-link command executed.
+
+### 41 — Test End
+
+**Evidence:** `41-test-end.txt`  
+**Status:** Recorded
+
+```bash
+date -Is
+```
+
+**Recorded output (including command header):**
+
+```text
+$ date -Is
+2026-12-19T10:06:01-05:00
+```
+
+End 10:06:01 UTC−05:00; elapsed wall time 40 minutes 2 seconds.
+
+### 42 — Evidence Inventory
+
+**Evidence:** `42-evidence-inventory.txt`  
+**Status:** Partial
+
+```bash
+ls -lh {01..39}-*.txt
+```
+
+Inventory glob covers prefixes 01–39 only; excludes later evidence and screenshot; multiple filenames for some numbers.
+
+### 43 — Evidence Sha256
+
+**Evidence:** `43-evidence-sha256.txt`  
+**Status:** Partial
+
+```bash
+sha256sum {01..40}-*.txt app.apk
+```
+
+Hash glob covers prefixes 01–40 and APK; excludes 41–43 and screenshot. Recorded APK hash consistent; see independent evidence comparison.
+
+## 4. Manifest and permissions
+
+Component counts independently parsed from supplied decoded manifest: {'activity': 26, 'provider': 5, 'service': 6, 'receiver': 3}. Export attributes: {'implicit': 24, 'false': 14, 'true': 2}. Implicit defaults depend on component type, intent filters and platform/target SDK.
+
+| Permission | Interpretation |
+| ---------- | -------------- |
+
+| `android.permission.WRITE_EXTERNAL_STORAGE` | Dangerous storage permission; denied in Phase 2 |
+
+| `android.permission.READ_EXTERNAL_STORAGE` | Dangerous storage permission; denied in Phase 2 |
+
+| `android.permission.VIBRATE` | Declared; not evidence of actual use |
+
+| `android.permission.INTERNET` | Declared; not evidence of actual use |
+
+| `android.permission.ACCESS_NETWORK_STATE` | Declared; not evidence of actual use |
+
+| `android.permission.WAKE_LOCK` | Declared; not evidence of actual use |
+
+| `com.android.launcher.permission.INSTALL_SHORTCUT` | Declared; not evidence of actual use |
+
+| `com.android.vending.BILLING` | Declared; not evidence of actual use |
+
+| `com.google.android.c2dm.permission.RECEIVE` | Declared; not evidence of actual use |
+
+| `com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE` | Declared; not evidence of actual use |
+
+## 5. Findings and risk register
+
+Ratings are provisional qualitative assessments; no CVSS score is assigned without a validated exploit path.
+
+| ID  | Finding | Rating / confidence | Evidence and remediation |
+| --- | ------- | ------------------- | ------------------------ |
+
+| P3-001 / 008 | Cleartext permitted; platform default network configuration | Potential medium impact; configuration confirmed | 14, 18, 36. Disable cleartext and enforce HTTPS; validate actual traffic on authorized staging. |
+
+| P3-002 | Backup enabled | Potential low–medium impact; configuration confirmed | 14, 17. Restrict backup of sensitive data; actual backup contents untested. |
+
+| P3-003 | Legacy target SDK | Maintenance concern | 06. Update SDK and dependencies; old target alone is not an exploit. |
+
+| P3-004 | jQuery 2.1.4 asset | Unvalidated dependency concern | 16. Upgrade and assess reachable usage. |
+
+| P3-005 | Exported components | Review required | 19. Firebase sign-in and messaging components declare permissions; launcher and tile implicit exports; validate input and URI grants in authorized build. |
+
+| P3-006 | Generic Android signing identity | Provenance unverified | 07. Compare certificate to trusted publisher release; signature validity is not publisher authenticity. |
+
+| P3-007 | Obfuscated names | Informational | 14, 16. Not evidence of malware or vulnerability. |
+
+| P3-009 | Internal path and stack trace in logs | Informational | 36 lines 60–80. userFunction.json missing; no file contents disclosed. Reduce verbose release logging. |
+
+| P3-010 | Firebase/advertising initialization | Privacy review | 36 lines 18–43. Crashlytics 17.1.1, Auth, measurement 31000 and Ads module observed; transmission not demonstrated. |
+
+| P3-011 | Resource and class-loader warnings | Informational | 36 lines 48–50, 132–138. Review resource closure and dependencies; not confirmed security defect. |
+
+## 6. Dynamic analysis and positive controls
+
+Runtime log also reports debugger not started (line 5), default network security (13–14), private file missing (60–80), duplicate classes and resource warnings. No fatal exception or sensitive keyword match in supplied capture. The log is brief and does not cover authenticated flows, actual network packets or all application features. PID 29729 is session-specific. Android rejected run-as twice; directory inspection was skipped, not passed. No sandbox escape was attempted or established. All five providers are explicitly non-exported; permission checks and FileProvider URI scope remain unvalidated.
+
+## 7. Evidence integrity and reconciliation
+
+The following comparison independently hashes mounted evidence bytes against the recorded closing manifest. A matching hash establishes consistency with that manifest, not chain-of-custody authenticity.
+
+| Uploaded evidence | Measured SHA-256 | Comparison |
+| ----------------- | ---------------- | ---------- |
+
+| `01-test-start.txt` | `2c22e89eb0aaf4def0522309cc7e7f3bd5c407753597e47b9128a8dbce82ad0e` | Match |
+
+| `02-device-connection.txt` | `d306b7a807fc5cd2d526aba9aed8e8b4ab11e92546c704d677161d0103d9b45e` | Match |
+
+| `03-apk-availability.txt` | `1b274360f3149c368d1f10bfa0fdae2a742ca718da6074346b7f45bf3fac4a07` | Match |
+
+| `04-apk-sha256.txt` | `c9b5fbdbf0e2bf5ec993c5cfc4f7c7ea862558f376eed59e8e402e91165ebca8` | Match |
+
+| `05-apk-file-type.txt` | `7561392b89f3277beea29c098faae04aa138e64d80cb771c28b54f858d69c4d0` | Match |
+
+| `06-apk-metadata.txt` | `d27df9e6cf721bdb8ce372f1c87e87135fc3f18c367f2f82fd046be325fdff5e` | Match |
+
+| `07-apk-signature.txt` | `20e313bca8ad9018dc4f11a1454e428f67ebc80894b2c52d487f915333239da9` | Match |
+
+| `08-apk-permissions.txt` | `64e4d109c403c15dc902f95d2f2414a2a820721a6ae9202c94cb4e8f34c60002` | Match |
+
+| `09-manifest-xmltree.txt` | `b6c1b73d715ba69d345fa1dd52aafbc17174a74e787c141ed4441b8a9b894a06` | Match |
+
+| `10-jadx-version.txt` | `2cd22cbfd6b983ba28d8235af3e5a2cb2091f77257dcdf9c48c8c9fdca3dab29` | Match |
+
+| `11-apktool-version.txt` | `2bb840127e51a72796c96398bff04ee78eb5362f7861d99456c5198959cdcdff` | Match |
+
+| `12-jadx-decompilation.txt` | `efd57fc60fd13fbcb06381e273063b0c3d25402ba3539a9c1e645541540777b5` | Match |
+
+| `13-apktool-decoding.txt` | `2024f443a511caf3a01c32828711672981ac96192d4a4cfafb98a4db5da9b2f5` | Match |
+
+| `14-decoded-manifest.txt` | `c8720ce7c724986f5e2220490e5a5edefea99839e585e531ed3247f4542a2e5a` | Match |
+
+| `15-apk-file-inventory.txt` | `93affffabb350d4ecd8f56e35edf8ce592d99f022731bebcabe5f907e3bb8a78` | Match |
+
+| `16-configuration-files.txt` | `7abd1c7b7df0f2678f997f09037483f15f9f7d87e63c4925367653c36ed1ec24` | Match |
+
+| `17-backup-debug-config.txt` | `722dee6223eb5a126cf5a847f977088953f478c0cc0d575c6a2adc844672fac0` | Match |
+
+| `18-network-security-config.txt` | `92bef7bae7ffc2af3c8a883eea4afdc5365379ef3ea1379d6436b22da6031551` | Match |
+
+| `19-exported-components.txt` | `cd511d7641c447e822b5b59781d1e6878d86d1d040f89eaf0aef947308983813` | Match |
+
+| `20-deep-link-config.txt` | `f22cab06c233b3cfb2639b842a96d451d7b2134645d3353247c78f2d9bd704ce` | Match |
+
+| `21-sensitive-value-review.txt` | `90832b5fd3ae028f028d04e164e42c7f8b16ee2bb970059dc41b719843fa0930` | Match |
+
+| `22-logging-review.txt` | `f8cdd6ebb01adaf86edb8d0402b7956f83480ea8ea0701a068635c130acb9826` | Match |
+
+| `23-local-storage-review.txt` | `af02f5fd0ed70897827e48233c97252ab6ce906918991de36ceb4be908200f47` | Match |
+
+| `24-webview-review.txt` | `88b5451ebdde9d55c445a62809db4e1e703fff62dd86f26dcf0e5973681323d5` | Match |
+
+| `25-tls-review.txt` | `e8a31f921513c9d1394981bf7620279f46a391961e1b3ee1d76f6653cdcfc839` | Match |
+
+| `26-cryptography-review.txt` | `0492851d0e90165b72e9e5d333ea6be63825d345aa42418fea5e915da1a863b2` | Match |
+
+| `27-endpoint-review.txt` | `895afcc3784a95b78983068b6a42690235b1733ca562dde0b823afb7b4fc9f67` | Match |
+
+| `28-authentication-session-review.txt` | `0f5029d3b4bf63b6a48474236592a26e50794dd11a0071fccc785a31cdcfaf8e` | Match |
+
+| `29-intent-input-review.txt` | `340cb10dee05cbfe28d42281c468772faee837d1522f3d7470d2bcaa8d9b9c00` | Match |
+
+| `30-installed-app-review.txt` | `63da114384ad2cfcfe2b52f9cdd33ada40d2ccb94b95b90ab7c13d4267143fe6` | Match |
+
+| `31-test-app-installation.txt` | `2c9a319e94952903fecd63d67de9b7bf4f2e11d8510493d46126bc31e6f3a71c` | Match |
+
+| `32-app-launch.txt` | `e07f71c708a316727bdaff63bad8e6abd9dce68fc2bba456c0096bf52e2d1075` | Match |
+
+| `33-app-process-identification.webp` | `38e9759af050bf3a8829b03e474826c51999fcbe5c3bbca00a377d63c7fc6fd4` | Not listed under this name / no matching digest |
+
+| `34-app-logcat.txt` | `de1b028a3090d65c31703feae8e6ba1ddb022681c76bcc7a5dedae80749a7930` | Match |
+
+| `35-app-process-id.txt` | `f4e8148ead63b5ccfa7215b835a261eefcd722acab3976cc2fabafc34f0a4623` | Matches recorded 34-app-process-id.txt |
+
+| `36-app-logcat.txt` | `92c02cb4230f85ffbde1603219b38e0275106c9b7e6372b4a5698c82b2c0e8f0` | Match |
+
+| `37-sensitive-log-review.txt` | `c3f5039879fb554a5f7352421d3ff4726da55b55a14bcab3bffaf93bc578d19d` | Match |
+
+| `38-sandbox-identity.txt` | `1a5fe97216077b7eea6f70f93ffdc03404149f3599de694393379155c426a8e7` | Match |
+
+| `39-sandbox-directory.txt` | `cb9d52fb7015f799f0e06a5a15b3239e53feee8ce0bba8913d623d9f9da346c4` | Match |
+
+| `40-deep-link-test.txt` | `c273456e91a4b698f6a26c1d5a7cccdc2d8595df2d4b943287adaa90787c2dee` | Match |
+
+| `41-test-end.txt` | `670248c7d76ab7c1e97cc15945700460e8762d6425f8f44e9cb58a9039434074` | Not listed under this name / no matching digest |
+
+| `42-evidence-inventory.txt` | `187c16e9dd172a1933b6444c3323dd5b3a3639df837c1cf3e0b0ab1c31f91db0` | Not listed under this name / no matching digest |
+
+| `43-evidence-sha256.txt` | `851aeba75be653ec937ccc1c9d7edbbefde3cf01bc03e14851f7b0796efd63ed` | Not listed under this name / no matching digest |
+
+Duplicate 38 byte equality: True.
+
+Recorded manifest entries not available under original names: `33-app-process-id.txt`, `34-app-process-id.txt`, `35-sensitive-log-review.txt`, `37-sandbox-directory.txt`, `38-sandbox-directory.txt`, `app.apk`. The APK is not mounted; its digest is recorded only. The inventory and hash files have narrower globs than the final numbering; 41–43 and screenshot were not covered by original hash list. Do not silently rename evidence or treat duplicate files as separate tests.
+
+## 8. Coverage and limitations
+
+| OWASP MASVS area | Coverage                                           |
+| ---------------- | -------------------------------------------------- |
+| STORAGE          | Partial; manifest and sandbox only                 |
+| CRYPTO           | Blocked                                            |
+| AUTH             | Blocked                                            |
+| NETWORK          | Partial; manifest/runtime configuration only       |
+| PLATFORM         | Partial; manifest and run-as                       |
+| CODE             | Partial; resource inventory, no Java source review |
+| RESILIENCE       | Partial; signature and debug restrictions          |
+| PRIVACY          | Partial; brief log and SDK inventory               |
+
+## 9. Recommended follow-up
+
+1. Confirm authorization and use an isolated test build with synthetic data.
+2. Resolve JADX path using the verified absolute APK path; confirm output exists before repeating commands 21–29. Preserve failed evidence.
+3. Correct command 30 to the actual package and record fresh targeted metadata. Do not reinstall unnecessarily.
+4. Validate storage, TLS, WebView, crypto, session and component behavior only within authorized scope.
+5. Regenerate a complete evidence manifest covering all final files except the manifest itself; preserve original hashes and document filename discrepancies. Redact unrelated installed apps and sensitive raw logs before publishing to GitHub.
+6. Disable USB debugging after assessment if no longer needed.
+
+## 10. Conclusion
+
+All 43 numbered evidence items are accounted for. The strongest demonstrated security control is non-debuggable run-as denial; the strongest configuration concerns are cleartext permission and backup eligibility. Ten static-analysis operations (JADX plus nine dependent searches) failed or were blocked. No confirmed exploitable vulnerability was established. Phase 3 evidence collection is closed, but full application security assessment remains incomplete pending authorized retesting.
