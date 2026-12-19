@@ -1,0 +1,2 @@
+$ grep -rilE 'TrustManager|HostnameVerifier|SSLContext|onReceivedSslError|CertificatePinner' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

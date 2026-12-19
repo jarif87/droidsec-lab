@@ -1,0 +1,2 @@
+$ grep -rilE 'Cipher\.getInstance|SecretKeySpec|MessageDigest|SecureRandom|IvParameterSpec' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

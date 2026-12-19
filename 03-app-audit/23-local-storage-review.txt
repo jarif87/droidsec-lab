@@ -1,0 +1,2 @@
+$ grep -rilE 'SharedPreferences|SQLiteDatabase|openFileOutput|EncryptedSharedPreferences' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

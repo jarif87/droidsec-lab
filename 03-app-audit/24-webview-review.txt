@@ -1,0 +1,2 @@
+$ grep -rilE 'setJavaScriptEnabled|addJavascriptInterface|setAllowFileAccess|setAllowUniversalAccessFromFileURLs|setMixedContentMode' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

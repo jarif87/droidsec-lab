@@ -1,0 +1,2 @@
+$ grep -rilE 'api_key|apikey|password|client_secret|access_token|private_key' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

@@ -1,0 +1,2 @@
+$ grep -rilE 'Authorization|Bearer|SessionManager|refreshToken|CookieManager|logout' jadx-output/sources
+grep: jadx-output/sources: No such file or directory

@@ -1,0 +1,2 @@
+$ grep -rilE 'Log\.(d|v|i|w|e)|System\.out\.print' jadx-output/sources
+grep: jadx-output/sources: No such file or directory
