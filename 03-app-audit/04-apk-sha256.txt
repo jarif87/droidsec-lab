@@ -1,0 +1,2 @@
+$ sha256sum app.apk
+ee3d91c9fc3b262f1fecb5af917144c34363982468956a67c9418e81e3b6bf16  app.apk

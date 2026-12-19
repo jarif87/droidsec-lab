@@ -1,0 +1,7 @@
+$ grep -nE 'intent-filter|BROWSABLE|android.intent.action.VIEW|android:scheme|android:host|android:path' apktool-output/AndroidManifest.xml
+16:            <intent-filter>
+19:            </intent-filter>
+47:            <intent-filter>
+49:            </intent-filter>
+65:            <intent-filter>
+67:            </intent-filter>

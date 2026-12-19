@@ -1,0 +1,2 @@
+$ ls -lh app.apk
+-rw-r--r-- 1 kali kali 24M Dec 19 08:49 app.apk

@@ -1,0 +1,2 @@
+$ file app.apk
+app.apk: Android package (APK), with AndroidManifest.xml

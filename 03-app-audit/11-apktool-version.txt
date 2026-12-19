@@ -1,0 +1,2 @@
+$ apktool --version
+2.7.0-dirty

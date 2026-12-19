@@ -1,0 +1,2 @@
+$ jadx -d jadx-output app.apk
+ERROR - Incorrect arguments: File not found /usr/share/jadx/bin/app.apk

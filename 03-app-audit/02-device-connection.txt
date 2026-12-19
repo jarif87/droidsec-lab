@@ -1,0 +1,4 @@
+$ adb devices -l
+List of devices attached
+bd0fe83c               device usb:1-2 product:RMX1993EEA model:RMX1993 device:RMX1993L1 transport_id:3
+
