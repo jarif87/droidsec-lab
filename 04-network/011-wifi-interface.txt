@@ -1,0 +1,17 @@
+========================================
+COMMAND: 011-wifi-interface
+DATE: 2026-12-21T06:11:39-05:00
+========================================
+adb -d shell ip addr show wlan0 
+
+=============== OUTPUT =================
+32: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1460 qdisc mq state UP group default qlen 3000
+    link/ether 66:b4:49:b3:5b:9a brd ff:ff:ff:ff:ff:ff
+    inet 192.168.0.237/24 brd 192.168.0.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::64b4:49ff:feb3:5b9a/64 scope link 
+       valid_lft forever preferred_lft forever
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:11:39-05:00

@@ -1,0 +1,21 @@
+========================================
+COMMAND: 052-target-services
+DATE: 2026-12-21T07:25:43-05:00
+========================================
+sudo nmap -Pn -sV --top-ports 1000 192.168.0.237 
+
+=============== OUTPUT =================
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-21 07:25 -0500
+Nmap scan report for 192.168.0.237
+Host is up (0.0052s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT    STATE    SERVICE     VERSION
+139/tcp filtered netbios-ssn
+MAC Address: 66:B4:49:B3:5B:9A (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 2.39 seconds
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T07:25:45-05:00

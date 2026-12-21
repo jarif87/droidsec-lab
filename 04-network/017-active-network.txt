@@ -1,0 +1,346 @@
+========================================
+COMMAND: 017-active-network
+DATE: 2026-12-21T06:12:30-05:00
+========================================
+adb -d shell dumpsys connectivity 
+
+=============== OUTPUT =================
+NetworkProviders for: TelephonyNetworkFactory[0] OplusWifiNetworkFactory2 PhoneSwitcherNetworkRequstListener WifiNetworkFactory TelephonyNetworkFactory[1] Ethernet UntrustedWifiNetworkFactory
+
+Active default network: 424
+
+Current Networks:
+  NetworkAgentInfo{ ni{[type: WIFI[], state: CONNECTED/CONNECTED, reason: (unspecified), extra: , failover: false, available: true, roaming: false]}  network{424}  nethandle{1824471830541}  lp{{InterfaceName: wlan0 LinkAddresses: [ fe80::64b4:49ff:feb3:5b9a/64,192.168.0.237/24 ] DnsAddresses: [ /192.168.0.1,/8.8.8.8 ] Domains: null MTU: 0 ServerAddress: /192.168.0.1 TcpBufferSizes: 524288,1048576,4525824,524288,1048576,4525824 Routes: [ fe80::/64 -> :: wlan0 mtu 0,192.168.0.0/24 -> 0.0.0.0 wlan0 mtu 0,0.0.0.0/0 -> 192.168.0.1 wlan0 mtu 0 ]}}  nc{[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED LinkUpBandwidth>=774494Kbps LinkDnBandwidth>=815257Kbps SignalStrength: -44 OwnerUid: 1000 SSID: "Home_5G" RequestorUid: -1 RequestorPackageName: null]}  Score{79}  everValidated{true}  lastValidated{true}  created{true} lingering{false} explicitlySelected{true} acceptUnvalidated{false} everCaptivePortalDetected{false} lastCaptivePortalDetected{false} partialConnectivity{false} acceptPartialConnectivity{false} clat{mBaseIface: null, mIface: null, mState: IDLE} }
+    Requests: REQUEST:3 LISTEN:81 BACKGROUND_REQUEST:0 total:84
+      NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ LISTEN id=4, [ Capabilities: FOREGROUND AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ LISTEN id=5, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ LISTEN id=7, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ LISTEN id=9, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&VALIDATED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+      NetworkRequest [ TRACK_DEFAULT id=12, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+      NetworkRequest [ LISTEN id=13, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+      NetworkRequest [ REQUEST id=14, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+      NetworkRequest [ LISTEN id=15, [ Transports: WIFI Capabilities: NOT_VPN AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+      NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10099 AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+      NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10099 AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+      NetworkRequest [ LISTEN id=18, [ AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+      NetworkRequest [ LISTEN id=19, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+      NetworkRequest [ LISTEN id=21, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+      NetworkRequest [ TRACK_DEFAULT id=55, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.qti.dpmserviceapp] ]
+      NetworkRequest [ LISTEN id=36140, [ Transports: CELLULAR|WIFI|BLUETOOTH|ETHERNET|VPN Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10220 AdministratorUids: [] RequestorUid: 10220 RequestorPackageName: com.facebook.services] ]
+      NetworkRequest [ TRACK_DEFAULT id=38091, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+      NetworkRequest [ LISTEN id=38092, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+      NetworkRequest [ TRACK_DEFAULT id=38261, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+      NetworkRequest [ TRACK_DEFAULT id=39435, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10086 AdministratorUids: [] RequestorUid: 10086 RequestorPackageName: com.qualcomm.qti.cne] ]
+      NetworkRequest [ LISTEN id=39436, [ Transports: WIFI Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10086 AdministratorUids: [] RequestorUid: 10086 RequestorPackageName: com.qualcomm.qti.cne] ]
+      NetworkRequest [ TRACK_DEFAULT id=41064, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+      NetworkRequest [ TRACK_DEFAULT id=41065, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+      NetworkRequest [ TRACK_DEFAULT id=41113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ TRACK_DEFAULT id=41114, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ LISTEN id=41115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ TRACK_DEFAULT id=41116, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ TRACK_DEFAULT id=41682, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ LISTEN id=41683, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41684, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41685, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ LISTEN id=41686, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ LISTEN id=41687, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41688, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41689, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41690, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41691, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41693, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41695, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10206 AdministratorUids: [] RequestorUid: 10206 RequestorPackageName: com.coloros.gamespace] ]
+      NetworkRequest [ TRACK_DEFAULT id=41697, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10231 AdministratorUids: [] RequestorUid: 10231 RequestorPackageName: com.instagram.barcelona] ]
+      NetworkRequest [ LISTEN id=41698, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10231 AdministratorUids: [] RequestorUid: 10231 RequestorPackageName: com.instagram.barcelona] ]
+      NetworkRequest [ TRACK_DEFAULT id=41704, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+      NetworkRequest [ LISTEN id=41705, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41706, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41708, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41709, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+      NetworkRequest [ LISTEN id=41747, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10195 AdministratorUids: [] RequestorUid: 10195 RequestorPackageName: com.coloros.weather.service] ]
+      NetworkRequest [ TRACK_DEFAULT id=41771, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ LISTEN id=41772, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+      NetworkRequest [ LISTEN id=41801, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ LISTEN id=41802, [ Transports: CELLULAR|WIFI|BLUETOOTH|ETHERNET|VPN Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41932, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10143 AdministratorUids: [] RequestorUid: 10143 RequestorPackageName: com.android.vending] ]
+      NetworkRequest [ LISTEN id=41933, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10143 AdministratorUids: [] RequestorUid: 10143 RequestorPackageName: com.android.vending] ]
+      NetworkRequest [ TRACK_DEFAULT id=41942, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10161 AdministratorUids: [] RequestorUid: 10161 RequestorPackageName: com.google.android.gm] ]
+      NetworkRequest [ LISTEN id=41943, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10161 AdministratorUids: [] RequestorUid: 10161 RequestorPackageName: com.google.android.gm] ]
+      NetworkRequest [ REQUEST id=41945, [ Transports: WIFI Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41946, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41954, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10236 AdministratorUids: [] RequestorUid: 10236 RequestorPackageName: com.google.android.apps.docs] ]
+      NetworkRequest [ TRACK_DEFAULT id=41955, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41956, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+      NetworkRequest [ LISTEN id=41957, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41958, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10157 AdministratorUids: [] RequestorUid: 10157 RequestorPackageName: com.google.android.calendar] ]
+      NetworkRequest [ TRACK_DEFAULT id=41959, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41960, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+      NetworkRequest [ TRACK_DEFAULT id=41961, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+      NetworkRequest [ LISTEN id=41962, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+      NetworkRequest [ TRACK_DEFAULT id=41964, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10880 AdministratorUids: [] RequestorUid: 10880 RequestorPackageName: org.telegram.messenger] ]
+      NetworkRequest [ LISTEN id=41965, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ LISTEN id=41966, [ Capabilities: INTERNET&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ TRACK_DEFAULT id=41967, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ LISTEN id=41968, [ Transports: CELLULAR|WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ TRACK_DEFAULT id=41969, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ TRACK_DEFAULT id=41972, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+      NetworkRequest [ LISTEN id=41973, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+      NetworkRequest [ TRACK_DEFAULT id=41974, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ TRACK_DEFAULT id=41976, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ LISTEN id=41977, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+      NetworkRequest [ TRACK_DEFAULT id=41979, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+      NetworkRequest [ LISTEN id=41980, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41982, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+      NetworkRequest [ TRACK_DEFAULT id=41983, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+    Lingered:
+
+Restrict background: false
+
+Status for known UIDs:
+  UID=10135 rules=1 (ALLOW_METERED)
+  UID=10164 rules=4 (REJECT_METERED)
+  UID=10172 rules=4 (REJECT_METERED)
+  UID=10183 rules=4 (REJECT_METERED)
+  UID=10193 rules=4 (REJECT_METERED)
+  UID=10249 rules=4 (REJECT_METERED)
+  UID=10484 rules=4 (REJECT_METERED)
+  UID=12431 rules=64 (REJECT_ALL)
+  UID=12450 rules=64 (REJECT_ALL)
+  UID=99910164 rules=4 (REJECT_METERED)
+  UID=99910172 rules=4 (REJECT_METERED)
+  UID=99910183 rules=4 (REJECT_METERED)
+  UID=99910193 rules=4 (REJECT_METERED)
+  UID=99910249 rules=4 (REJECT_METERED)
+  UID=99910484 rules=4 (REJECT_METERED)
+  
+Network Requests:
+  uid/pid:1000/1325 NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=4, [ Capabilities: FOREGROUND AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=5, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ TRACK_DEFAULT id=6, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=7, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=8, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=9, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ LISTEN id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&VALIDATED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1325 NetworkRequest [ TRACK_DEFAULT id=11, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1073/2713 NetworkRequest [ TRACK_DEFAULT id=12, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+  uid/pid:1073/2713 NetworkRequest [ LISTEN id=13, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+  uid/pid:1073/2713 NetworkRequest [ REQUEST id=14, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.google.android.networkstack] ]
+  uid/pid:10099/2542 NetworkRequest [ LISTEN id=15, [ Transports: WIFI Capabilities: NOT_VPN AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+  uid/pid:10099/2542 NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10099 AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+  uid/pid:10099/2542 NetworkRequest [ TRACK_DEFAULT id=17, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10099 AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+  uid/pid:10099/2542 NetworkRequest [ LISTEN id=18, [ AdministratorUids: [] RequestorUid: 10099 RequestorPackageName: com.android.systemui] ]
+  uid/pid:1001/3028 NetworkRequest [ LISTEN id=19, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  uid/pid:1001/3028 NetworkRequest [ LISTEN id=21, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  uid/pid:1001/3028 NetworkRequest [ LISTEN id=22, [ Transports: CELLULAR Capabilities: INTERNET&NOT_VPN AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  uid/pid:1000/3845 NetworkRequest [ LISTEN id=24, [ Transports: VPN Capabilities: NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: com.coloros.deepthinker] ]
+  uid/pid:1001/2764 NetworkRequest [ TRACK_DEFAULT id=55, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.qti.dpmserviceapp] ]
+  uid/pid:10220/28838 NetworkRequest [ LISTEN id=36140, [ Transports: CELLULAR|WIFI|BLUETOOTH|ETHERNET|VPN Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10220 AdministratorUids: [] RequestorUid: 10220 RequestorPackageName: com.facebook.services] ]
+  uid/pid:10162/12566 NetworkRequest [ TRACK_DEFAULT id=38091, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+  uid/pid:10162/12566 NetworkRequest [ LISTEN id=38092, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+  uid/pid:10162/12566 NetworkRequest [ TRACK_DEFAULT id=38261, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10162 AdministratorUids: [] RequestorUid: 10162 RequestorPackageName: com.google.android.inputmethod.latin] ]
+  uid/pid:10086/21672 NetworkRequest [ TRACK_DEFAULT id=39435, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10086 AdministratorUids: [] RequestorUid: 10086 RequestorPackageName: com.qualcomm.qti.cne] ]
+  uid/pid:10086/21672 NetworkRequest [ LISTEN id=39436, [ Transports: WIFI Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10086 AdministratorUids: [] RequestorUid: 10086 RequestorPackageName: com.qualcomm.qti.cne] ]
+  uid/pid:10086/21672 NetworkRequest [ LISTEN id=39437, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10086 AdministratorUids: [] RequestorUid: 10086 RequestorPackageName: com.qualcomm.qti.cne] ]
+  uid/pid:10245/18846 NetworkRequest [ TRACK_DEFAULT id=41064, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+  uid/pid:10245/18846 NetworkRequest [ TRACK_DEFAULT id=41065, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+  uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41113, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41114, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:10144/19611 NetworkRequest [ LISTEN id=41115, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41116, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41682, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ LISTEN id=41683, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41684, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41685, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ LISTEN id=41686, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ LISTEN id=41687, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41688, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41689, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41690, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41691, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ TRACK_DEFAULT id=41693, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:10206/11657 NetworkRequest [ TRACK_DEFAULT id=41695, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10206 AdministratorUids: [] RequestorUid: 10206 RequestorPackageName: com.coloros.gamespace] ]
+  uid/pid:10231/12284 NetworkRequest [ TRACK_DEFAULT id=41697, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10231 AdministratorUids: [] RequestorUid: 10231 RequestorPackageName: com.instagram.barcelona] ]
+  uid/pid:10231/12284 NetworkRequest [ LISTEN id=41698, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10231 AdministratorUids: [] RequestorUid: 10231 RequestorPackageName: com.instagram.barcelona] ]
+  uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41704, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  uid/pid:12432/12812 NetworkRequest [ LISTEN id=41705, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41706, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41708, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41709, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  uid/pid:10195/16005 NetworkRequest [ LISTEN id=41747, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 10195 AdministratorUids: [] RequestorUid: 10195 RequestorPackageName: com.coloros.weather.service] ]
+  uid/pid:10144/20051 NetworkRequest [ TRACK_DEFAULT id=41771, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:10144/20051 NetworkRequest [ LISTEN id=41772, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  uid/pid:12318/10719 NetworkRequest [ LISTEN id=41801, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:12318/10719 NetworkRequest [ LISTEN id=41802, [ Transports: CELLULAR|WIFI|BLUETOOTH|ETHERNET|VPN Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 12318 AdministratorUids: [] RequestorUid: 12318 RequestorPackageName: com.instagram.android] ]
+  uid/pid:10143/9400 NetworkRequest [ TRACK_DEFAULT id=41932, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10143 AdministratorUids: [] RequestorUid: 10143 RequestorPackageName: com.android.vending] ]
+  uid/pid:10143/9400 NetworkRequest [ LISTEN id=41933, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10143 AdministratorUids: [] RequestorUid: 10143 RequestorPackageName: com.android.vending] ]
+  uid/pid:10161/10338 NetworkRequest [ TRACK_DEFAULT id=41942, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10161 AdministratorUids: [] RequestorUid: 10161 RequestorPackageName: com.google.android.gm] ]
+  uid/pid:10161/10338 NetworkRequest [ LISTEN id=41943, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10161 AdministratorUids: [] RequestorUid: 10161 RequestorPackageName: com.google.android.gm] ]
+  uid/pid:10244/10372 NetworkRequest [ REQUEST id=41944, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+  uid/pid:10244/10372 NetworkRequest [ REQUEST id=41945, [ Transports: WIFI Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+  uid/pid:10244/10372 NetworkRequest [ TRACK_DEFAULT id=41946, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+  uid/pid:10244/10372 NetworkRequest [ REQUEST id=41947, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10244 AdministratorUids: [] RequestorUid: 10244 RequestorPackageName: com.daraz.android] ]
+  uid/pid:10236/12089 NetworkRequest [ TRACK_DEFAULT id=41954, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10236 AdministratorUids: [] RequestorUid: 10236 RequestorPackageName: com.google.android.apps.docs] ]
+  uid/pid:10163/12131 NetworkRequest [ TRACK_DEFAULT id=41955, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+  uid/pid:10163/12131 NetworkRequest [ TRACK_DEFAULT id=41956, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+  uid/pid:10163/12131 NetworkRequest [ LISTEN id=41957, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+  uid/pid:10157/12157 NetworkRequest [ TRACK_DEFAULT id=41958, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10157 AdministratorUids: [] RequestorUid: 10157 RequestorPackageName: com.google.android.calendar] ]
+  uid/pid:10163/12131 NetworkRequest [ TRACK_DEFAULT id=41959, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+  uid/pid:10163/12131 NetworkRequest [ TRACK_DEFAULT id=41960, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10163 AdministratorUids: [] RequestorUid: 10163 RequestorPackageName: com.google.android.youtube] ]
+  uid/pid:10154/12550 NetworkRequest [ TRACK_DEFAULT id=41961, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+  uid/pid:10154/12550 NetworkRequest [ LISTEN id=41962, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+  uid/pid:10880/12779 NetworkRequest [ TRACK_DEFAULT id=41964, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10880 AdministratorUids: [] RequestorUid: 10880 RequestorPackageName: org.telegram.messenger] ]
+  uid/pid:10135/12989 NetworkRequest [ LISTEN id=41965, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ LISTEN id=41966, [ Capabilities: INTERNET&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ TRACK_DEFAULT id=41967, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ LISTEN id=41968, [ Transports: CELLULAR|WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ TRACK_DEFAULT id=41969, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10154/12550 NetworkRequest [ TRACK_DEFAULT id=41972, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+  uid/pid:10154/12550 NetworkRequest [ LISTEN id=41973, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10154 AdministratorUids: [] RequestorUid: 10154 RequestorPackageName: com.android.chrome] ]
+  uid/pid:10135/12989 NetworkRequest [ TRACK_DEFAULT id=41974, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ TRACK_DEFAULT id=41976, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10135/12989 NetworkRequest [ LISTEN id=41977, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41979, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  uid/pid:10322/13627 NetworkRequest [ LISTEN id=41980, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41982, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41983, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+
+mLegacyTypeTracker:
+  Supported types: 0 1 2 3 4 5 7 9 10 11 12 15 17
+  Current state:
+    1 [424 WIFI]
+
+
+Supported Socket keepalives: [1, 3, 0, 0, 0, 0, 0, 0]
+Reserved Privileged keepalives: 2
+Allowed Unprivileged keepalives per uid: 2
+Socket keepalives:
+
+Bad Wi-Fi avoidance: false
+  Config restrict:   true
+  User setting:      prompt
+  Network overrides:
+
+MultipathPolicyTracker:
+
+mNetworkRequestInfoLogs (most recent first):
+  2026-12-21T17:11:10.285 - RELEASE uid/pid:10251/10068 NetworkRequest [ LISTEN id=41939, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10251 AdministratorUids: [] RequestorUid: 10251 RequestorPackageName: com.google.android.apps.translate] ]
+  2026-12-21T17:11:10.284 - RELEASE uid/pid:10251/10068 NetworkRequest [ TRACK_DEFAULT id=41938, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10251 AdministratorUids: [] RequestorUid: 10251 RequestorPackageName: com.google.android.apps.translate] ]
+  2026-12-21T17:11:08.919 - RELEASE uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41987, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  2026-12-21T17:11:08.639 - REGISTER uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41987, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  2026-12-21T17:04:40.489 - RELEASE uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41986, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  2026-12-21T17:04:39.755 - REGISTER uid/pid:10144/19611 NetworkRequest [ TRACK_DEFAULT id=41986, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10144 AdministratorUids: [] RequestorUid: 10144 RequestorPackageName: com.google.android.googlequicksearchbox] ]
+  2026-12-21T17:04:38.585 - RELEASE uid/pid:10245/18846 NetworkRequest [ LISTEN id=41985, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+  2026-12-21T17:04:38.391 - REGISTER uid/pid:10245/18846 NetworkRequest [ LISTEN id=41985, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10245 AdministratorUids: [] RequestorUid: 10245 RequestorPackageName: com.whatsapp] ]
+  2026-12-21T17:03:48.055 - RELEASE uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41984, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:48.011 - REGISTER uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41984, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:22.738 - REGISTER uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41983, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:22.548 - REGISTER uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41982, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:22.433 - RELEASE uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41981, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:22.354 - REGISTER uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41981, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:21.869 - REGISTER uid/pid:10322/13627 NetworkRequest [ LISTEN id=41980, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:21.864 - REGISTER uid/pid:10322/13627 NetworkRequest [ TRACK_DEFAULT id=41979, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10322 AdministratorUids: [] RequestorUid: 10322 RequestorPackageName: com.global.foodpanda.android] ]
+  2026-12-21T17:03:21.665 - RELEASE uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41978, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  2026-12-21T17:03:21.424 - REGISTER uid/pid:12432/12812 NetworkRequest [ TRACK_DEFAULT id=41978, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 12432 AdministratorUids: [] RequestorUid: 12432 RequestorPackageName: app.morphe.android.youtube] ]
+  2026-12-21T17:02:21.748 - REGISTER uid/pid:10135/12989 NetworkRequest [ LISTEN id=41977, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+  2026-12-21T17:02:21.741 - REGISTER uid/pid:10135/12989 NetworkRequest [ TRACK_DEFAULT id=41976, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10135 AdministratorUids: [] RequestorUid: 10135 RequestorPackageName: com.google.android.gms] ]
+
+mNetworkInfoBlockingLogs (most recent first):
+  2026-12-21T17:00:24.061 - UNBLOCKED 10880
+  2026-12-21T16:50:05.484 - UNBLOCKED 10244
+  2026-12-21T16:49:59.965 - UNBLOCKED 12427(41931) on netId 424
+  2026-12-21T16:49:59.961 - UNBLOCKED 12427(41930) on netId 424
+  2026-12-21T16:49:59.960 - UNBLOCKED 12427(41929) on netId 424
+  2026-12-21T16:49:59.950 - UNBLOCKED 12427(41928) on netId 424
+  2026-12-21T16:49:59.950 - UNBLOCKED 12427(41927) on netId 424
+  2026-12-21T16:49:59.947 - UNBLOCKED 12427
+  2026-12-21T16:49:59.936 - UNBLOCKED 12427(41926) on netId 424
+  2026-12-21T16:49:59.931 - UNBLOCKED 10880(41917) on netId 424
+  2026-12-21T16:46:22.820 - BLOCKED 12427
+  2026-12-21T16:33:55.928 - BLOCKED 10880
+  2026-12-21T16:32:48.391 - UNBLOCKED 10249
+  2026-12-21T16:31:49.963 - UNBLOCKED 12432
+  2026-12-21T16:31:48.538 - UNBLOCKED 10206
+  2026-12-21T16:31:46.104 - UNBLOCKED 10151(41881) on netId 424
+  2026-12-21T16:31:46.080 - UNBLOCKED 10157(41880) on netId 424
+  2026-12-21T16:31:46.058 - UNBLOCKED 12432(41746) on netId 424
+  2026-12-21T16:31:46.058 - UNBLOCKED 12432(41709) on netId 424
+  2026-12-21T16:31:46.058 - UNBLOCKED 12432(41708) on netId 424
+  2026-12-21T16:31:46.058 - UNBLOCKED 12432(41706) on netId 424
+  2026-12-21T16:31:46.057 - UNBLOCKED 12432(41705) on netId 424
+  2026-12-21T16:31:46.057 - UNBLOCKED 12432(41704) on netId 424
+  2026-12-21T16:31:46.019 - UNBLOCKED 10206(41695) on netId 424
+  2026-12-21T16:31:45.976 - BLOCKED 10206
+  2026-12-21T16:02:35.725 - BLOCKED 12432
+  2026-12-21T15:57:27.964 - BLOCKED 10151(41881) on netId 424
+  2026-12-21T15:57:27.956 - BLOCKED 10157(41880) on netId 424
+  2026-12-21T15:57:27.947 - BLOCKED 12432(41746) on netId 424
+  2026-12-21T15:57:27.946 - BLOCKED 12432(41709) on netId 424
+  2026-12-21T15:57:27.946 - BLOCKED 12432(41708) on netId 424
+  2026-12-21T15:57:27.946 - BLOCKED 12432(41706) on netId 424
+  2026-12-21T15:57:27.945 - BLOCKED 12432(41705) on netId 424
+  2026-12-21T15:57:27.945 - BLOCKED 12432(41704) on netId 424
+  2026-12-21T15:57:27.926 - BLOCKED 10206(41695) on netId 424
+  2026-12-21T15:54:59.492 - UNBLOCKED 12432
+  2026-12-21T15:54:50.012 - UNBLOCKED 10206
+  2026-12-21T15:54:47.698 - UNBLOCKED 10265
+  2026-12-21T15:54:47.639 - UNBLOCKED 10265(41868) on netId 424
+  2026-12-21T15:54:47.639 - UNBLOCKED 10265(41867) on netId 424
+
+NetTransition WakeLock activity (most recent first):
+  total acquisitions: 228
+  total releases: 228
+  cumulative duration: 12996s
+  longest duration: 60s
+  2026-12-21T15:34:46.560 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-21T15:33:46.543 - ACQUIRE for [423 WIFI]
+  2026-12-21T13:53:57.901 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-21T13:52:57.896 - ACQUIRE for [422 WIFI]
+  2026-12-21T05:03:58.777 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-21T05:02:58.772 - ACQUIRE for [421 WIFI]
+  2026-12-21T03:16:32.886 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-21T03:15:32.822 - ACQUIRE for [420 WIFI]
+  2026-12-21T02:40:49.297 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-21T02:39:49.282 - ACQUIRE for [419 WIFI]
+  2026-12-20T14:57:40.408 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-20T14:56:40.341 - ACQUIRE for [418 WIFI]
+  2026-12-20T13:17:21.233 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-20T13:16:21.221 - ACQUIRE for [417 WIFI]
+  2026-12-20T05:27:49.510 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-20T05:26:49.501 - ACQUIRE for [416 WIFI]
+  2026-12-20T04:52:50.631 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-20T04:51:50.622 - ACQUIRE for [415 WIFI]
+  2026-12-20T02:29:43.794 - RELEASE (EVENT_EXPIRE_NET_TRANSITION_WAKELOCK)
+  2026-12-20T02:28:43.759 - ACQUIRE for [414 WIFI]
+  
+  bandwidth update requests (by uid):
+
+NetworkStackClient logs:
+  2026-11-02T15:40:06.779 - Network stack init
+  2026-11-02T15:40:10.467 - Network stack service start requested
+  2026-11-02T15:40:12.867 - Network stack service connected
+  2026-11-02T15:40:12.869 - Network stack service registered
+  2026-11-02T15:40:06.778 - Network stack init
+  2026-11-02T15:40:10.413 - Starting networking module android.net.INetworkStackConnector
+  2026-11-02T15:40:10.414 - Starting networking module in network_stack process
+  2026-11-02T15:40:10.467 - Networking module service start requested
+  2026-11-02T15:40:10.467 - Starting networking module android.net.ITetheringConnector
+  2026-11-02T15:40:10.467 - Starting networking module in network_stack process
+  2026-11-02T15:40:10.471 - Networking module service start requested
+  2026-11-02T15:40:12.867 - Networking module service connected
+  2026-11-02T15:40:12.867 - onServiceConnected ComponentName: ComponentInfo{com.google.android.networkstack/com.android.server.NetworkStackService}
+  2026-11-02T15:40:12.869 - Networking module service connected
+  2026-11-02T15:40:12.870 - onServiceConnected ComponentName: ComponentInfo{com.google.android.networkstack.tethering/com.android.networkstack.tethering.TetheringService}
+  
+  pendingNetStackRequests length: 0
+
+Permission Monitor:
+  Interface filtering rules:
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:12:30-05:00

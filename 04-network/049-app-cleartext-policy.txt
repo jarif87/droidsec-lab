@@ -1,0 +1,2659 @@
+========================================
+COMMAND: 049-app-cleartext-policy
+DATE: 2026-12-21T06:57:22-05:00
+========================================
+adb -d shell dumpsys package net.quetta.browser 
+
+=============== OUTPUT =================
+Activity Resolver Table:
+  Full MIME Types:
+      application/epub+zip:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      application/x-zip-compressed:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      multipart/related:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 4adc255
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1efd46a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "multipart/related"
+      video/3gpp:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      video/webm:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      application/x-tar:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      application/ogg:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      application/pdf:
+        90c8f74 net.quetta.browser/org.chromium.chrome.browser.document.PdfLauncherActivityAlias filter 5c69c9d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+      application/rar:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      application/zip:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      text/html:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+      audio/x-m4a:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/x-mp3:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/x-wav:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/matroska:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      video/matroska:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      audio/x-matroska:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      application/azw3:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      application/x-mobi8-ebook:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      */*:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d552ed1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: /.*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mht}"
+          StaticType: "*"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      video/x-m4v:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      application/x-mobipocket-ebook:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      audio/aac:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/mp3:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/mp4:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/ogg:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/wav:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      application/x-rar-compressed:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      video/*:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter 24de709
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "video"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      application/xhtml+xml:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+      text/plain:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d72cc3f
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      application/x-azw3:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      message/rfc822:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 9d1ed5b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "message/rfc822"
+      video/mp4:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      video/ogg:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      application/x-7z-compressed:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      audio/flac:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/mpeg:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      audio/webm:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      application/vnd.rar:
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+      application/vnd.amazon.ebook:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      application/vnd.amazon.mobi8-ebook:
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      video/x-matroska:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+
+  Base MIME Types:
+      multipart:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 4adc255
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1efd46a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "multipart/related"
+      text:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d72cc3f
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+      audio:
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+      video:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+      message:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 9d1ed5b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "message/rfc822"
+      application:
+        90c8f74 net.quetta.browser/org.chromium.chrome.browser.document.PdfLauncherActivityAlias filter 5c69c9d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+
+  Wild MIME Types:
+      *:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d552ed1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: /.*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mht}"
+          StaticType: "*"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      video:
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter 24de709
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "video"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+  Schemes:
+      googlechrome:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1f56599
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+      file:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 4adc255
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 9d1ed5b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "message/rfc822"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 415f9f8
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: /.*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mht}"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d552ed1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: /.*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mht}"
+          StaticType: "*"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter 66e4fff
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          Path: "PatternMatcher{GLOB: .*.txt}"
+          Path: "PatternMatcher{GLOB: .*.TXT}"
+          Path: "PatternMatcher{GLOB: .*.epub}"
+          Path: "PatternMatcher{GLOB: .*.EPUB}"
+          Path: "PatternMatcher{GLOB: .*.mobi}"
+          Path: "PatternMatcher{GLOB: .*.MOBI}"
+          Path: "PatternMatcher{GLOB: .*.azw3}"
+          Path: "PatternMatcher{GLOB: .*.AZW3}"
+          Path: "PatternMatcher{GLOB: .*.azw}"
+          Path: "PatternMatcher{GLOB: .*.AZW}"
+          Path: "PatternMatcher{GLOB: .*.prc}"
+          Path: "PatternMatcher{GLOB: .*.PRC}"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter 791f1cc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "content"
+          Scheme: "file"
+          Path: "PatternMatcher{GLOB: .*.txt}"
+          Path: "PatternMatcher{GLOB: .*.TXT}"
+          Path: "PatternMatcher{GLOB: .*.epub}"
+          Path: "PatternMatcher{GLOB: .*.EPUB}"
+          Path: "PatternMatcher{GLOB: .*.mobi}"
+          Path: "PatternMatcher{GLOB: .*.MOBI}"
+          Path: "PatternMatcher{GLOB: .*.azw3}"
+          Path: "PatternMatcher{GLOB: .*.AZW3}"
+          Path: "PatternMatcher{GLOB: .*.azw}"
+          Path: "PatternMatcher{GLOB: .*.AZW}"
+          Path: "PatternMatcher{GLOB: .*.prc}"
+          Path: "PatternMatcher{GLOB: .*.PRC}"
+      http:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1f56599
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter eacbda4
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+        d281d3c net.quetta.browser/org.chromium.chrome.browser.dragdrop.DragAndDropLauncherActivity filter b64eac5
+          Action: "org.chromium.chrome.browser.dragdrop.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+      about:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1f56599
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+      https:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1d2ee0
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "https"
+          Authority: "account.quetta.net": -1
+          Path: "PatternMatcher{PREFIX: /login}"
+          AutoVerify=true
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1f56599
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter eacbda4
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+        d281d3c net.quetta.browser/org.chromium.chrome.browser.dragdrop.DragAndDropLauncherActivity filter b64eac5
+          Action: "org.chromium.chrome.browser.dragdrop.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+        118d034 net.quetta.browser/org.chromium.chrome.browser.browserservices.ManageTrustedWebActivityDataActivity filter d30c3d2
+          Action: "android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "https"
+      content:
+        90c8f74 net.quetta.browser/org.chromium.chrome.browser.document.PdfLauncherActivityAlias filter 5c69c9d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1efd46a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 9d1ed5b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "message/rfc822"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter 66e4fff
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          Path: "PatternMatcher{GLOB: .*.txt}"
+          Path: "PatternMatcher{GLOB: .*.TXT}"
+          Path: "PatternMatcher{GLOB: .*.epub}"
+          Path: "PatternMatcher{GLOB: .*.EPUB}"
+          Path: "PatternMatcher{GLOB: .*.mobi}"
+          Path: "PatternMatcher{GLOB: .*.MOBI}"
+          Path: "PatternMatcher{GLOB: .*.azw3}"
+          Path: "PatternMatcher{GLOB: .*.AZW3}"
+          Path: "PatternMatcher{GLOB: .*.azw}"
+          Path: "PatternMatcher{GLOB: .*.AZW}"
+          Path: "PatternMatcher{GLOB: .*.prc}"
+          Path: "PatternMatcher{GLOB: .*.PRC}"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter 791f1cc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "content"
+          Scheme: "file"
+          Path: "PatternMatcher{GLOB: .*.txt}"
+          Path: "PatternMatcher{GLOB: .*.TXT}"
+          Path: "PatternMatcher{GLOB: .*.epub}"
+          Path: "PatternMatcher{GLOB: .*.EPUB}"
+          Path: "PatternMatcher{GLOB: .*.mobi}"
+          Path: "PatternMatcher{GLOB: .*.MOBI}"
+          Path: "PatternMatcher{GLOB: .*.azw3}"
+          Path: "PatternMatcher{GLOB: .*.AZW3}"
+          Path: "PatternMatcher{GLOB: .*.azw}"
+          Path: "PatternMatcher{GLOB: .*.AZW}"
+          Path: "PatternMatcher{GLOB: .*.prc}"
+          Path: "PatternMatcher{GLOB: .*.PRC}"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter f61ed1b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*.zip}"
+          Path: "PatternMatcher{GLOB: .*.ZIP}"
+          Path: "PatternMatcher{GLOB: .*.7z}"
+          Path: "PatternMatcher{GLOB: .*.7Z}"
+          Path: "PatternMatcher{GLOB: .*.rar}"
+          Path: "PatternMatcher{GLOB: .*.RAR}"
+          Path: "PatternMatcher{GLOB: .*.tar}"
+          Path: "PatternMatcher{GLOB: .*.TAR}"
+          Path: "PatternMatcher{GLOB: .*.tar.gz}"
+          Path: "PatternMatcher{GLOB: .*.TAR.GZ}"
+          Path: "PatternMatcher{GLOB: .*.tar.xz}"
+          Path: "PatternMatcher{GLOB: .*.TAR.XZ}"
+
+  Non-Data Actions:
+      org.chromium.chrome.browser.webapps.ActivateWebApkActivity.ACTIVATE:
+        1585946 net.quetta.browser/org.chromium.chrome.browser.webapps.ActivateWebApkActivity filter ff58707
+          Action: "org.chromium.chrome.browser.webapps.ActivateWebApkActivity.ACTIVATE"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MEDIA_SEARCH:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 82ecd36
+          Action: "android.intent.action.MEDIA_SEARCH"
+          Category: "android.intent.category.DEFAULT"
+      org.chromium.chrome.browser.webapps.WebappManager.ACTION_START_SECURE_WEBAPP:
+        c72e99c net.quetta.browser/org.chromium.chrome.browser.webapps.SecureWebAppLauncher filter ac32fa5
+          Action: "org.chromium.chrome.browser.webapps.WebappManager.ACTION_START_SECURE_WEBAPP"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1e2c4e3
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.NOTIFICATION_PREFERENCES"
+        c9e2472 net.quetta.browser/com.google.android.apps.chrome.AppIconStyle08 filter 9c70c3
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        6c99d40 net.quetta.browser/com.google.android.apps.chrome.AppIconStyle07 filter 141a479
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        7a615be net.quetta.browser/com.google.android.apps.chrome.AppIconStyle06 filter b4b561f
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        e4b4d6c net.quetta.browser/com.google.android.apps.chrome.AppIconStyle05 filter 52f0f35
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        3a9cfca net.quetta.browser/com.google.android.apps.chrome.AppIconStyle04 filter cd9353b
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        d55d458 net.quetta.browser/com.google.android.apps.chrome.AppIconStyle03 filter 84e69b1
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        d7d1e96 net.quetta.browser/com.google.android.apps.chrome.AppIconStyle02 filter b9bea17
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+        77fde04 net.quetta.browser/com.google.android.apps.chrome.Main filter 22eefed
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.APP_BROWSER"
+      com.google.android.apps.chrome.webapps.WebappManager.ACTION_START_WEBAPP:
+        a179de9 net.quetta.browser/org.chromium.chrome.browser.webapps.WebappLauncherActivity filter 9616a6e
+          Action: "com.google.android.apps.chrome.webapps.WebappManager.ACTION_START_WEBAPP"
+          Category: "android.intent.category.DEFAULT"
+      org.chromium.chrome.browser.dummy.action:
+        3f7d128 net.quetta.browser/org.chromium.chrome.browser.customtabs.CustomTabActivity filter f2e6e41
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        3a2efe6 net.quetta.browser/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity filter 35c6927
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        18cd7d4 net.quetta.browser/org.chromium.chrome.browser.ChromeTabbedActivity filter 4b2ad7d
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        77fde04 net.quetta.browser/com.google.android.apps.chrome.Main filter 9648e22
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        36b10b3 net.quetta.browser/org.chromium.chrome.browser.ChromeTabbedActivity2 filter 11ed670
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        c3dbf7a net.quetta.browser/org.chromium.chrome.browser.webapps.WebappActivity filter 8fde32b
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+        d930388 net.quetta.browser/org.chromium.chrome.browser.webapps.SameTaskWebApkActivity filter 5dc2121
+          Action: "org.chromium.chrome.browser.dummy.action"
+          Category: "com.google.intent.category.DAYDREAM"
+          Category: "com.google.intent.category.CARDBOARD"
+      org.webapk.ACTION_START_WEBAPK:
+        a179de9 net.quetta.browser/org.chromium.chrome.browser.webapps.WebappLauncherActivity filter bfc050f
+          Action: "org.webapk.ACTION_START_WEBAPK"
+          Category: "android.intent.category.DEFAULT"
+      android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA:
+        118d034 net.quetta.browser/org.chromium.chrome.browser.browserservices.ManageTrustedWebActivityDataActivity filter 338ae5d
+          Action: "android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA"
+          Category: "android.intent.category.DEFAULT"
+      android.speech.action.VOICE_SEARCH_RESULTS:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter c380437
+          Action: "android.speech.action.VOICE_SEARCH_RESULTS"
+          Category: "android.intent.category.DEFAULT"
+      com.sec.android.airview.HOVER:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter c9286c2
+          Action: "com.sec.android.airview.HOVER"
+      org.chromium.chrome.browser.incognito.OPEN_PRIVATE_TAB:
+        2de2c1a net.quetta.browser/org.chromium.chrome.browser.incognito.IncognitoTabLauncher filter 24e34b
+          Action: "org.chromium.chrome.browser.incognito.OPEN_PRIVATE_TAB"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.WEB_SEARCH:
+        fd98ca3 net.quetta.browser/org.chromium.chrome.browser.searchwidget.SearchActivity filter 18cbba0
+          Action: "android.intent.action.WEB_SEARCH"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.SEARCH:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 22ce70d
+          Action: "android.intent.action.SEARCH"
+
+  MIME Typed Actions:
+      android.intent.action.SEND:
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d72cc3f
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter 24de709
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "video"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      android.intent.action.VIEW:
+        90c8f74 net.quetta.browser/org.chromium.chrome.browser.document.PdfLauncherActivityAlias filter 5c69c9d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 7c7105e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "googlechrome"
+          Scheme: "http"
+          Scheme: "https"
+          Scheme: "about"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter bd6590c
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "text/html"
+          StaticType: "application/xhtml+xml"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 4adc255
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 1efd46a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "multipart/related"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter 9d1ed5b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "message/rfc822"
+        7b6b512 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher filter d552ed1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: /.*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*.mht}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mhtml}"
+          Path: "PatternMatcher{GLOB: /.*..*..*..*..*..*..*..*..*..*.mht}"
+          StaticType: "*"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+        b7eacd3 net.quetta.browser/org.chromium.chrome.browser.media.MediaLauncherActivity filter bca1010
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "video/webm"
+          StaticType: "video/ogg"
+          StaticType: "video/mp4"
+          StaticType: "video/matroska"
+          StaticType: "video/x-matroska"
+          StaticType: "video/x-m4v"
+          StaticType: "video/3gpp"
+        1864d0e net.quetta.browser/org.chromium.chrome.browser.media.AudioLauncherActivity filter 87d432f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "file"
+          Scheme: "content"
+          StaticType: "audio/wav"
+          StaticType: "audio/x-wav"
+          StaticType: "audio/webm"
+          StaticType: "audio/ogg"
+          StaticType: "audio/flac"
+          StaticType: "audio/mpeg"
+          StaticType: "audio/mp3"
+          StaticType: "audio/x-mp3"
+          StaticType: "audio/mp4"
+          StaticType: "audio/matroska"
+          StaticType: "audio/x-matroska"
+          StaticType: "application/ogg"
+          StaticType: "audio/aac"
+          StaticType: "audio/x-m4a"
+        7d6d359 net.quetta.browser/.reader.reading.ui.ReadBookActivity filter ab34b1e
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          Scheme: "file"
+          StaticType: "text/plain"
+          StaticType: "application/epub+zip"
+          StaticType: "application/x-mobipocket-ebook"
+          StaticType: "application/vnd.amazon.ebook"
+          StaticType: "application/vnd.amazon.mobi8-ebook"
+          StaticType: "application/x-mobi8-ebook"
+          StaticType: "application/azw3"
+          StaticType: "application/x-azw3"
+        984c15 net.quetta.browser/com.safebrowser.cloak.archive.OpenArchiveActivity filter 544fb2a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/zip"
+          StaticType: "application/x-zip-compressed"
+          StaticType: "application/x-7z-compressed"
+          StaticType: "application/rar"
+          StaticType: "application/vnd.rar"
+          StaticType: "application/x-rar-compressed"
+          StaticType: "application/x-tar"
+
+Receiver Resolver Table:
+  Schemes:
+      package:
+        456b7ce net.quetta.browser/org.chromium.chrome.browser.browserservices.InstalledWebappBroadcastReceiver filter c4136ef
+          Action: "android.intent.action.PACKAGE_FULLY_REMOVED"
+          Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+          Action: "android.intent.action.PACKAGE_REMOVED"
+          Scheme: "package"
+
+  Non-Data Actions:
+      com.android.chrome.safe_browsing.LOGIN:
+        78f9ff6 net.quetta.browser/org.chromium.chrome.browser.safe_browsing.PasswordProtectionBroadcastReceiver filter 9283ff7
+          Action: "com.android.chrome.safe_browsing.LOGIN"
+      org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.actor.ACTION_CANCEL:
+        5964cd0 net.quetta.browser/org.chromium.chrome.browser.actor.ActorBroadcastReceiver filter 54644c9
+          Action: "org.chromium.chrome.browser.actor.ACTION_PAUSE"
+          Action: "org.chromium.chrome.browser.actor.ACTION_RESUME"
+          Action: "org.chromium.chrome.browser.actor.ACTION_CANCEL"
+      org.chromium.chrome.browser.notifications.REPORT_AS_SAFE:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      android.intent.action.LOCALE_CHANGED:
+        b0dc582 net.quetta.browser/org.chromium.chrome.browser.notifications.channels.LocaleChangedBroadcastReceiver filter b96e493
+          Action: "android.intent.action.LOCALE_CHANGED"
+        25b65fc net.quetta.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch filter 82a82da
+          Action: "android.intent.action.LOCALE_CHANGED"
+        c94530b net.quetta.browser/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider filter 99cc401
+          Action: "android.intent.action.LOCALE_CHANGED"
+      org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.actor.ACTION_PAUSE:
+        5964cd0 net.quetta.browser/org.chromium.chrome.browser.actor.ActorBroadcastReceiver filter 54644c9
+          Action: "org.chromium.chrome.browser.actor.ACTION_PAUSE"
+          Action: "org.chromium.chrome.browser.actor.ACTION_RESUME"
+          Action: "org.chromium.chrome.browser.actor.ACTION_CANCEL"
+      org.chromium.chrome.browser.actor.ACTION_RESUME:
+        5964cd0 net.quetta.browser/org.chromium.chrome.browser.actor.ActorBroadcastReceiver filter 54644c9
+          Action: "org.chromium.chrome.browser.actor.ACTION_PAUSE"
+          Action: "org.chromium.chrome.browser.actor.ACTION_RESUME"
+          Action: "org.chromium.chrome.browser.actor.ACTION_CANCEL"
+      com.google.android.c2dm.intent.RECEIVE:
+        d25eb8 net.quetta.browser/com.google.firebase.iid.FirebaseInstanceIdReceiver filter cbe9491
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+      org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      android.app.action.APP_BLOCK_STATE_CHANGED:
+        7487894 net.quetta.browser/org.chromium.chrome.browser.notifications.permissions.NotificationPermissionChangeReceiver filter 5109f3d
+          Action: "android.app.action.APP_BLOCK_STATE_CHANGED"
+          Action: "android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"
+      org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED:
+        7487894 net.quetta.browser/org.chromium.chrome.browser.notifications.permissions.NotificationPermissionChangeReceiver filter 5109f3d
+          Action: "android.app.action.APP_BLOCK_STATE_CHANGED"
+          Action: "android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"
+      org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      org.chromium.chrome.browser.notifications.ALWAYS_ALLOW:
+        53df2a6 net.quetta.browser/org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver filter db314e7
+          Action: "org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"
+          Action: "org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"
+          Action: "org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"
+          Action: "org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"
+      android.appwidget.action.APPWIDGET_UPDATE:
+        25b65fc net.quetta.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch filter 6e56485
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+        c94530b net.quetta.browser/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider filter 1f6e5e8
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+      android.intent.action.MY_PACKAGE_REPLACED:
+        9aaae64 net.quetta.browser/org.chromium.chrome.browser.upgrade.PackageReplacedBroadcastReceiver filter 426e8cd
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+
+Service Resolver Table:
+  Non-Data Actions:
+      androidx.media3.session.MediaSessionService:
+        ce62ce2 net.quetta.browser/org.chromium.chrome.browser.base.CloakMediaSessionService filter 87a2873
+          Action: "androidx.media3.session.MediaSessionService"
+          Action: "android.media.browse.MediaBrowserService"
+      androidx.media3.exoplayer.downloadService.action.RESTART:
+        ac52ec4 net.quetta.browser/org.chromium.chrome.browser.base.CloakOfflineMediaService filter 9ccd1ad
+          Action: "androidx.media3.exoplayer.downloadService.action.RESTART"
+          Action: "androidx.media3.exoplayer.downloadService.action.INIT"
+          Category: "android.intent.category.DEFAULT"
+      org.chromium.intent.action.UPDATE_PAYMENT_DETAILS:
+        242462c net.quetta.browser/org.chromium.components.payments.PaymentDetailsUpdateService filter 9a178f5
+          Action: "org.chromium.intent.action.UPDATE_PAYMENT_DETAILS"
+      androidx.media3.exoplayer.downloadService.action.INIT:
+        ac52ec4 net.quetta.browser/org.chromium.chrome.browser.base.CloakOfflineMediaService filter 9ccd1ad
+          Action: "androidx.media3.exoplayer.downloadService.action.RESTART"
+          Action: "androidx.media3.exoplayer.downloadService.action.INIT"
+          Category: "android.intent.category.DEFAULT"
+      com.google.firebase.MESSAGING_EVENT:
+        ec69332 net.quetta.browser/com.google.firebase.messaging.FirebaseMessagingService filter 6121883
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+        17e8a00 net.quetta.browser/org.chromium.chrome.browser.services.gcm.ChromeGcmListenerService filter cecf239
+          Action: "com.google.firebase.MESSAGING_EVENT"
+      android.support.customtabs.action.CustomTabsService:
+        3c6b07e net.quetta.browser/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService filter 4d3b9df
+          Action: "android.support.customtabs.action.CustomTabsService"
+          Category: "androidx.browser.auth.category.AuthTab"
+          Category: "androidx.browser.customtabs.category.ColorSchemeCustomization"
+          Category: "androidx.browser.customtabs.category.EphemeralBrowsing"
+          Category: "androidx.browser.customtabs.category.NavBarColorCustomization"
+          Category: "androidx.browser.customtabs.category.SetNetwork"
+          Category: "androidx.browser.trusted.category.ImmersiveMode"
+          Category: "androidx.browser.trusted.category.LaunchSiteSettings"
+          Category: "androidx.browser.trusted.category.LaunchWebApkSiteSettings"
+          Category: "androidx.browser.trusted.category.TrustedWebActivities"
+          Category: "androidx.browser.trusted.category.TrustedWebActivitySplashScreensV1"
+          Category: "androidx.browser.trusted.category.WebShareTargetV2"
+      android.media.browse.MediaBrowserService:
+        ce62ce2 net.quetta.browser/org.chromium.chrome.browser.base.CloakMediaSessionService filter 87a2873
+          Action: "androidx.media3.session.MediaSessionService"
+          Action: "android.media.browse.MediaBrowserService"
+      android.intent.action.MEDIA_BUTTON:
+        f19568a net.quetta.browser/org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$PlaybackListenerService filter ee414fb
+          Action: "android.intent.action.MEDIA_BUTTON"
+        aa39918 net.quetta.browser/org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$PresentationListenerService filter ddaf71
+          Action: "android.intent.action.MEDIA_BUTTON"
+        c3e5156 net.quetta.browser/org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$CastListenerService filter 1d505d7
+          Action: "android.intent.action.MEDIA_BUTTON"
+
+Preferred Activities User 0:
+  Schemes:
+      https:
+        6d40b81 net.quetta.browser/com.google.android.apps.chrome.IntentDispatcher
+         mMatch=0x500000 mAlways=false
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "https"
+
+Permissions:
+  Permission [net.quetta.browser.permission.CHILD_SERVICE] (3a322a5):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature
+    perm=Permission{f2da520 net.quetta.browser.permission.CHILD_SERVICE}
+
+Permissions:
+  Permission [net.quetta.browser.TOS_ACKED] (1a2367a):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature|privileged
+    perm=Permission{57f3ed9 net.quetta.browser.TOS_ACKED}
+
+Permissions:
+  Permission [net.quetta.browser.permission.DEBUG] (b068e2b):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature
+    perm=Permission{12a109e net.quetta.browser.permission.DEBUG}
+
+Permissions:
+  Permission [net.quetta.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (15dd288):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature
+    perm=Permission{82d677f net.quetta.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Permissions:
+  Permission [net.quetta.browser.permission.READ_WRITE_BOOKMARK_FOLDERS] (8484421):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature|privileged
+    perm=Permission{c17f34c net.quetta.browser.permission.READ_WRITE_BOOKMARK_FOLDERS}
+
+Permissions:
+  Permission [net.quetta.browser.permission.C2D_MESSAGE] (e0d4046):
+    sourcePackage=net.quetta.browser
+    uid=12220 gids=null type=0 prot=signature
+    perm=Permission{b1bef95 net.quetta.browser.permission.C2D_MESSAGE}
+
+Registered ContentProviders:
+  net.quetta.browser/androidx.core.content.FileProvider:
+    Provider{2298aa net.quetta.browser/androidx.core.content.FileProvider}
+  net.quetta.browser/org.chromium.ui.base.ClipboardTextDataProvider:
+    Provider{6bafc9b net.quetta.browser/org.chromium.ui.base.ClipboardTextDataProvider}
+  net.quetta.browser/org.chromium.chrome.browser.screenshotprovider.ScreenshotContentProvider:
+    Provider{176f838 net.quetta.browser/org.chromium.chrome.browser.screenshotprovider.ScreenshotContentProvider}
+  net.quetta.browser/org.chromium.chrome.browser.provider.PageContentProvider:
+    Provider{298f011 net.quetta.browser/org.chromium.chrome.browser.provider.PageContentProvider}
+  net.quetta.browser/org.chromium.chrome.browser.util.ChromeFileProvider:
+    Provider{2699576 net.quetta.browser/org.chromium.chrome.browser.util.ChromeFileProvider}
+  net.quetta.browser/org.chromium.chrome.browser.autofill.AutofillThirdPartyModeContentProvider:
+    Provider{1c2c777 net.quetta.browser/org.chromium.chrome.browser.autofill.AutofillThirdPartyModeContentProvider}
+  net.quetta.browser/org.chromium.chrome.browser.provider.ChromeBrowserProvider:
+    Provider{5bf5fe4 net.quetta.browser/org.chromium.chrome.browser.provider.ChromeBrowserProvider}
+  net.quetta.browser/org.chromium.chrome.browser.pdf.PdfContentProvider:
+    Provider{b7c4d net.quetta.browser/org.chromium.chrome.browser.pdf.PdfContentProvider}
+  net.quetta.browser/org.chromium.chrome.browser.download.DownloadFileProvider:
+    Provider{5519302 net.quetta.browser/org.chromium.chrome.browser.download.DownloadFileProvider}
+  net.quetta.browser/org.chromium.ui.dragdrop.DropDataContentProvider:
+    Provider{4126413 net.quetta.browser/org.chromium.ui.dragdrop.DropDataContentProvider}
+
+ContentProvider Authorities:
+  [net.quetta.browser.ClipboardTextDataProvider]:
+    Provider{6bafc9b net.quetta.browser/org.chromium.ui.base.ClipboardTextDataProvider}
+      applicationInfo=ApplicationInfo{49650 net.quetta.browser}
+  [net.quetta.browser.ChromeBrowserProvider]:
+    Provider{5bf5fe4 net.quetta.browser/org.chromium.chrome.browser.provider.ChromeBrowserProvider}
+      applicationInfo=ApplicationInfo{9a09049 net.quetta.browser}
+  [net.quetta.browser.PageContentProvider]:
+    Provider{298f011 net.quetta.browser/org.chromium.chrome.browser.provider.PageContentProvider}
+      applicationInfo=ApplicationInfo{6c9dd4e net.quetta.browser}
+  [net.quetta.browser.AutofillThirdPartyModeContentProvider]:
+    Provider{1c2c777 net.quetta.browser/org.chromium.chrome.browser.autofill.AutofillThirdPartyModeContentProvider}
+      applicationInfo=ApplicationInfo{db52e6f net.quetta.browser}
+  [net.quetta.browser.DownloadFileProvider]:
+    Provider{5519302 net.quetta.browser/org.chromium.chrome.browser.download.DownloadFileProvider}
+      applicationInfo=ApplicationInfo{324c77c net.quetta.browser}
+  [net.quetta.browser.ScreenshotContentProvider]:
+    Provider{176f838 net.quetta.browser/org.chromium.chrome.browser.screenshotprovider.ScreenshotContentProvider}
+      applicationInfo=ApplicationInfo{158e805 net.quetta.browser}
+  [net.quetta.browser.ShareFileProvider]:
+    Provider{2298aa net.quetta.browser/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{26a805a net.quetta.browser}
+  [net.quetta.browser.PdfContentProvider]:
+    Provider{b7c4d net.quetta.browser/org.chromium.chrome.browser.pdf.PdfContentProvider}
+      applicationInfo=ApplicationInfo{a10428b net.quetta.browser}
+  [net.quetta.browser.FileProvider]:
+    Provider{2699576 net.quetta.browser/org.chromium.chrome.browser.util.ChromeFileProvider}
+      applicationInfo=ApplicationInfo{fb4df68 net.quetta.browser}
+  [net.quetta.browser.browser]:
+    Provider{5bf5fe4 net.quetta.browser/org.chromium.chrome.browser.provider.ChromeBrowserProvider}
+      applicationInfo=ApplicationInfo{e84ff81 net.quetta.browser}
+  [net.quetta.browser]:
+    Provider{5bf5fe4 net.quetta.browser/org.chromium.chrome.browser.provider.ChromeBrowserProvider}
+      applicationInfo=ApplicationInfo{3404826 net.quetta.browser}
+  [net.quetta.browser.DropDataProvider]:
+    Provider{4126413 net.quetta.browser/org.chromium.ui.dragdrop.DropDataContentProvider}
+      applicationInfo=ApplicationInfo{bbe7c67 net.quetta.browser}
+
+Key Set Manager:
+  [net.quetta.browser]
+      Signing KeySets: 1750
+
+Packages:
+  Package [net.quetta.browser] (e5458e6):
+    userId=12220
+    pkg=Package{8ac8a14 net.quetta.browser}
+    codePath=/data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==
+    resourcePath=/data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==
+    legacyNativeLibraryDir=/data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=1560295 minSdk=29 targetSdk=37
+    versionName=2.2.7
+    splits=[base, chrome, config.en, on_demand]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{8ac8a14 net.quetta.browser}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE ISOLATED_SPLIT_LOADING PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/net.quetta.browser
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2026-12-21 17:15:29
+    firstInstallTime=2026-01-04 03:28:15
+    lastUpdateTime=2026-12-21 17:18:45
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{f7ae8d4 version:3, signatures:[b24ccd84], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    declared permissions:
+      net.quetta.browser.permission.CHILD_SERVICE: prot=signature, INSTALLED
+      net.quetta.browser.permission.READ_WRITE_BOOKMARK_FOLDERS: prot=signature|privileged, INSTALLED
+      net.quetta.browser.TOS_ACKED: prot=signature|privileged, INSTALLED
+      net.quetta.browser.permission.C2D_MESSAGE: prot=signature, INSTALLED
+      net.quetta.browser.permission.DEBUG: prot=signature, INSTALLED
+      net.quetta.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.HIDE_OVERLAY_WINDOWS
+      android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.BLUETOOTH_ADVERTISE
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_SCAN
+      android.permission.REORDER_TASKS
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.CAMERA
+      android.permission.CAPTURE_KEYBOARD
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION
+      android.permission.FOREGROUND_SERVICE
+      android.permission.FOREGROUND_SERVICE_CAMERA
+      android.permission.FOREGROUND_SERVICE_MICROPHONE
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+      android.permission.FOREGROUND_SERVICE_DATA_SYNC
+      android.permission.FOREGROUND_SERVICE_SHORT_SERVICE
+      android.permission.RUN_USER_INITIATED_JOBS
+      android.permission.INTERNET
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.NFC
+      android.permission.POST_NOTIFICATIONS
+      android.permission.POST_PROMOTED_NOTIFICATIONS
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.READ_EXTERNAL_STORAGE: restricted=true
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.RECORD_AUDIO
+      android.permission.REPOSITION_SELF_WINDOWS
+      android.permission.USE_CREDENTIALS
+      android.permission.USE_BIOMETRIC
+      android.permission.USE_FINGERPRINT
+      android.permission.VIBRATE
+      android.permission.WAKE_LOCK
+      android.permission.WRITE_EXTERNAL_STORAGE: restricted=true
+      android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS
+      android.permission.CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS
+      android.permission.CREDENTIAL_MANAGER_SET_ORIGIN
+      android.permission.QUERY_ADVANCED_PROTECTION_MODE
+      android.permission.ACCESS_HID
+      android.permission.USE_LOOPBACK_INTERFACE
+      android.permission.ACCESS_LOCAL_NETWORK
+      net.quetta.browser.permission.C2D_MESSAGE
+      net.quetta.browser.permission.READ_WRITE_BOOKMARK_FOLDERS
+      net.quetta.browser.TOS_ACKED
+      com.chrome.permission.DEVICE_EXTRAS
+      com.google.android.c2dm.permission.RECEIVE
+      com.android.launcher.permission.INSTALL_SHORTCUT
+      android.permission.USE_PINNED_WINDOWING_LAYER
+      net.quetta.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.ACCESS_ADSERVICES_AD_ID
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.NFC: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      net.quetta.browser.TOS_ACKED: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      net.quetta.browser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      net.quetta.browser.permission.READ_WRITE_BOOKMARK_FOLDERS: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      net.quetta.browser.permission.C2D_MESSAGE: granted=true
+    User 0: ceDataInode=4856970 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /system/product/overlay/GoogleExtServicesConfigOverlay.apk
+      /system/product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+      /system/product/overlay/ModuleMetadataGoogleOverlay.apk
+      /system/product/overlay/FrameworksResCommon.apk
+      /system/product/overlay/FrameworksResCommonQva.apk
+      /my_product/overlay/android_framework_res_overlay.display.product.19672.apk
+      /vendor/overlay/FrameworksResTarget.apk
+      /my_product/overlay/framework_res_overlay_ZERO_TOUCH.19672.apk
+      lastDisabledCaller: com.android.vending
+      gids=[3002, 3003, 3001]
+      runtime permissions:
+        android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.CAMERA: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+      disabledComponents:
+        org.chromium.chrome.browser.media.AudioLauncherActivity
+        org.chromium.chrome.browser.document.PdfLauncherActivityAlias
+      enabledComponents:
+        org.chromium.chrome.browser.incognito.IncognitoTabLauncher
+        org.chromium.chrome.browser.media.MediaLauncherActivity
+        org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+    com.meld.app:
+      net.quetta.browser
+    com.snaptube.premium:
+      net.quetta.browser
+    com.revanced.net.revancedmanager:
+      net.quetta.browser
+  queries via intent:
+    [com.google.android.gms,com.google.android.gsf]:
+      net.quetta.browser
+    com.google.android.apps.wellbeing:
+      net.quetta.browser
+    com.android.vending:
+      net.quetta.browser
+    com.google.android.keep:
+      net.quetta.browser
+    com.google.ar.core:
+      net.quetta.browser
+    com.google.android.calendar:
+      net.quetta.browser
+    com.google.android.gm:
+      net.quetta.browser
+    com.google.android.inputmethod.latin:
+      net.quetta.browser
+    com.google.android.youtube:
+      net.quetta.browser
+    com.google.android.apps.maps:
+      net.quetta.browser
+    com.coloros.filemanager:
+      net.quetta.browser
+    com.coloros.phonemanager:
+      net.quetta.browser
+    com.instagram.barcelona:
+      net.quetta.browser
+    com.google.android.apps.docs:
+      net.quetta.browser
+    com.daraz.android:
+      net.quetta.browser
+    com.whatsapp:
+      net.quetta.browser
+    com.bKash.customerapp:
+      net.quetta.browser
+    com.google.android.apps.translate:
+      net.quetta.browser
+    com.ubercab:
+      net.quetta.browser
+    com.global.foodpanda.android:
+      net.quetta.browser
+    photo.editor.photoeditor.photoeditorpro:
+      net.quetta.browser
+    com.tencent.ig:
+      net.quetta.browser
+    com.pathao.user:
+      net.quetta.browser
+    com.xodo.pdf.reader:
+      net.quetta.browser
+    com.ibbl.cellfin:
+      net.quetta.browser
+    com.media365ltd.doctime:
+      net.quetta.browser
+    com.konasl.nagad:
+      net.quetta.browser
+    app.revanced.android.gms:
+      net.quetta.browser
+    video.player.videoplayer:
+      net.quetta.browser
+    com.os.airforce:
+      net.quetta.browser
+    com.instagram.android:
+      net.quetta.browser
+    com.dominos.bd:
+      net.quetta.browser
+    com.google.android.apps.nbu.files:
+      net.quetta.browser
+    com.google.android.apps.bard:
+      net.quetta.browser
+    com.gamma.scan:
+      net.quetta.browser
+    com.snaptube.premium:
+      net.quetta.browser
+    com.revanced.net.revancedmanager:
+      net.quetta.browser
+    app.morphe.android.youtube:
+      net.quetta.browser
+    com.jndapp.iconpack.minimalist:
+      net.quetta.browser
+  queryable via interaction:
+    User 0:
+
+Package Changes:
+  Sequence number=18016
+  User 0:
+    seq=226, package=com.bKash.customerapp
+    seq=2164, package=com.android.stk
+    seq=3184, package=com.dubox.drive
+    seq=4924, package=com.facebook.katana
+    seq=5316, package=com.facebook.lite
+    seq=6084, package=com.google.android.apps.authenticator2
+    seq=6268, package=com.freevpnplanet
+    seq=6515, package=bd.com.upay.customer
+    seq=8680, package=com.konasl.nagad
+    seq=11281, package=com.reddit.frontpage
+    seq=11355, package=video.player.videoplayer
+    seq=11716, package=com.dominos.bd
+    seq=13121, package=com.ibbl.cellfin
+    seq=13122, package=com.google.android.marvin.talkback
+    seq=13562, package=com.daraz.android
+    seq=13885, package=com.google.android.accessibility.soundamplifier
+    seq=14004, package=com.google.android.apps.bard
+    seq=14280, package=com.gamma.scan
+    seq=15073, package=com.google.android.verifier
+    seq=15140, package=com.google.ar.core
+    seq=15171, package=com.pathao.user
+    seq=15187, package=org.telegram.messenger
+    seq=15452, package=com.facebook.system
+    seq=15689, package=com.google.android.safetycore
+    seq=15691, package=com.media365ltd.doctime
+    seq=15814, package=com.nsave.app
+    seq=15887, package=com.google.android.apps.work.clouddpc
+    seq=15946, package=com.google.android.apps.wellbeing
+    seq=16040, package=com.softifybd.sbnetwork
+    seq=16186, package=com.xodo.pdf.reader
+    seq=16538, package=com.coloros.phonemanager
+    seq=16607, package=com.facebook.services
+    seq=16684, package=com.tencent.ig
+    seq=16796, package=com.instagram.barcelona
+    seq=17028, package=com.google.android.apps.translate
+    seq=17030, package=com.google.android.calendar
+    seq=17031, package=com.google.android.inputmethod.latin
+    seq=17034, package=com.ubercab
+    seq=17169, package=com.google.android.apps.maps
+    seq=17170, package=com.google.android.youtube
+    seq=17281, package=com.surfshark.vpnclient.android
+    seq=17380, package=com.google.android.googlequicksearchbox
+    seq=17389, package=com.google.android.gms
+    seq=17390, package=com.google.android.gm
+    seq=17391, package=com.google.android.contactkeys
+    seq=17587, package=com.google.android.webview
+    seq=17616, package=com.google.android.keep
+    seq=17619, package=com.google.android.tts
+    seq=17620, package=com.google.android.apps.nbu.files
+    seq=17621, package=com.android.chrome
+    seq=17622, package=com.whatsapp
+    seq=17623, package=com.global.foodpanda.android
+    seq=17642, package=com.os.airforce
+    seq=17646, package=com.instagram.android
+    seq=17683, package=com.google.android.projection.gearhead
+    seq=17780, package=com.antivirus
+    seq=17782, package=app.revanced.android.gms
+    seq=17950, package=com.android.vending
+    seq=18010, package=com.google.android.apps.docs
+    seq=18014, package=com.facebook.appmanager
+    seq=18015, package=net.quetta.browser
+
+
+Dexopt state:
+  [net.quetta.browser]
+    path: /data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==/base.apk
+      arm64: [status=speed-profile] [reason=install]
+    path: /data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==/split_chrome.apk
+      arm64: [status=speed-profile] [reason=install]
+    path: /data/app/~~rFaLBxCgO1DHqkXlJQMBNg==/net.quetta.browser-h3BfYstuxKFKZKuUAPTzag==/split_on_demand.apk
+      arm64: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [net.quetta.browser]
+     base.apk - 1140
+     split_chrome.apk - 2517
+     split_on_demand.apk - 454
+
+APEX session state:
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:57:22-05:00

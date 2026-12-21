@@ -1,0 +1,39 @@
+========================================
+COMMAND: 013-all-routes
+DATE: 2026-12-21T06:11:53-05:00
+========================================
+adb -d shell ip route show table all 
+
+=============== OUTPUT =================
+default via 192.168.0.1 dev wlan0 table 1032 proto static 
+192.168.0.0/24 dev wlan0 table 1032 proto static scope link 
+255.0.1.0 dev r_rmnet_data0 table 1052 proto static scope link 
+default dev dummy0 table 1003 proto static scope link 
+192.168.0.0/24 dev wlan0 proto kernel scope link src 192.168.0.237 
+broadcast 127.0.0.0 dev lo table local proto kernel scope link src 127.0.0.1 
+local 127.0.0.0/8 dev lo table local proto kernel scope host src 127.0.0.1 
+local 127.0.0.1 dev lo table local proto kernel scope host src 127.0.0.1 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+broadcast 192.168.0.0 dev wlan0 table local proto kernel scope link src 192.168.0.237 
+local 192.168.0.237 dev wlan0 table local proto kernel scope host src 192.168.0.237 
+broadcast 192.168.0.255 dev wlan0 table local proto kernel scope link src 192.168.0.237 
+fe80::/64 dev wlan0 table 1032 proto kernel metric 256 pref medium
+fe80::/64 dev wlan0 table 1032 proto static metric 1024 pref medium
+fd95:d1e:12:: dev r_rmnet_data0 table 1052 proto static metric 1024 pref medium
+fe80::/64 dev r_rmnet_data0 table 1052 proto kernel metric 256 pref medium
+fe80::/64 dev dummy0 table 1003 proto kernel metric 256 pref medium
+default dev dummy0 table 1003 proto static metric 1024 pref medium
+local ::1 dev lo table local proto kernel metric 0 pref medium
+anycast fe80:: dev dummy0 table local proto kernel metric 0 pref medium
+anycast fe80:: dev wlan0 table local proto kernel metric 0 pref medium
+anycast fe80:: dev r_rmnet_data0 table local proto kernel metric 0 pref medium
+local fe80::1c42:3ff:fe5f:41e dev dummy0 table local proto kernel metric 0 pref medium
+local fe80::64b4:49ff:feb3:5b9a dev wlan0 table local proto kernel metric 0 pref medium
+local fe80::83c1:f647:adc1:f040 dev r_rmnet_data0 table local proto kernel metric 0 pref medium
+ff00::/8 dev dummy0 table local metric 256 pref medium
+ff00::/8 dev wlan0 table local metric 256 pref medium
+ff00::/8 dev r_rmnet_data0 table local metric 256 pref medium
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:11:53-05:00

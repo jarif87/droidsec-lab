@@ -1,0 +1,14 @@
+========================================
+COMMAND: 024-kali-routes
+DATE: 2026-12-21T06:18:04-05:00
+========================================
+ip route 
+
+=============== OUTPUT =================
+default via 192.168.0.1 dev eth0 proto dhcp src 192.168.0.191 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+192.168.0.0/24 dev eth0 proto kernel scope link src 192.168.0.191 metric 100 
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:18:04-05:00

@@ -1,0 +1,15 @@
+========================================
+COMMAND: 038-packet-summary
+DATE: 2026-12-21T06:49:44-05:00
+========================================
+tshark -r phone-test.pcap 
+
+=============== OUTPUT =================
+    1   0.000000 192.168.0.237 → 239.255.255.250 SSDP 167 M-SEARCH * HTTP/1.1 
+    2 528.924062 192.168.0.237 → 224.0.0.251  MDNS 79 Standard query 0x0001 PTR _meshcop._udp.local, "QU" question
+    3 529.927007 192.168.0.237 → 224.0.0.251  MDNS 79 Standard query 0x0002 PTR _meshcop._udp.local, "QM" question
+    4 530.936905 192.168.0.237 → 224.0.0.251  MDNS 79 Standard query 0x0003 PTR _meshcop._udp.local, "QM" question
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:49:44-05:00

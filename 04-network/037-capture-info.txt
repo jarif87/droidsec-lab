@@ -1,0 +1,37 @@
+========================================
+COMMAND: 037-capture-info
+DATE: 2026-12-21T06:49:26-05:00
+========================================
+capinfos phone-test.pcap 
+
+=============== OUTPUT =================
+File name:           phone-test.pcap
+File type:           Wireshark/tcpdump/... - pcap
+File encapsulation:  Ethernet
+File timestamp precision:  microseconds (6)
+Packet size limit:   file hdr: 262144 bytes
+Number of packets:   4
+File size:           492 bytes
+Data size:           404 bytes
+Capture duration:    530.936905 seconds
+Earliest packet time: 2026-12-21 06:31:58.765413
+Latest packet time:   2026-12-21 06:40:49.702318
+Data byte rate:      0 bytes/s
+Data bit rate:       6 bits/s
+Average packet size: 101.00 bytes
+Average packet rate: 0 packets/s
+SHA256:              a8911fb95634fbff7c688754b77573bf4ff0ee3d640589cc6369ed95eca3d21f
+SHA1:                978a7dafd9f86ca8288bd7434cc6ce7b9f1ba9a7
+Strict time order:   True
+Number of interfaces in file: 1
+Interface #0 info:
+                     Encapsulation = Ethernet (1 - ether)
+                     Capture length = 262144
+                     Time precision = microseconds (6)
+                     Time ticks per second = 1000000
+                     Number of stat entries = 0
+                     Number of packets = 4
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:49:26-05:00

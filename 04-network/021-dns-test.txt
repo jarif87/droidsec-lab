@@ -1,0 +1,20 @@
+========================================
+COMMAND: 021-dns-test
+DATE: 2026-12-21T06:17:40-05:00
+========================================
+adb -d shell ping -c 4 example.com 
+
+=============== OUTPUT =================
+PING example.com (172.66.147.243) 56(84) bytes of data.
+64 bytes from 172.66.147.243: icmp_seq=1 ttl=56 time=5.51 ms
+64 bytes from 172.66.147.243: icmp_seq=2 ttl=56 time=14.8 ms
+64 bytes from 172.66.147.243: icmp_seq=3 ttl=56 time=16.8 ms
+64 bytes from 172.66.147.243: icmp_seq=4 ttl=56 time=18.7 ms
+
+--- example.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 5.510/13.980/18.711/5.082 ms
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:17:43-05:00

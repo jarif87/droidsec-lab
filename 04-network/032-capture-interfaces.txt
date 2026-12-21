@@ -1,0 +1,14 @@
+========================================
+COMMAND: 032-capture-interfaces
+DATE: 2026-12-21T06:22:36-05:00
+========================================
+ip -br link 
+
+=============== OUTPUT =================
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             08:00:27:8f:a3:6d <BROADCAST,MULTICAST,UP,LOWER_UP> 
+docker0          DOWN           52:87:58:05:14:6a <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+
+============= EXIT CODE ================
+0
+FINISHED: 2026-12-21T06:22:36-05:00
